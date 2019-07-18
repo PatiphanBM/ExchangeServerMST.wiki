@@ -1,13 +1,13 @@
-[Account]:https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#account
+[Account]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#account
 [Execution]: #
 [LoginResult]: #
 [NewOrderRequest]: #
 [Symbol]: #
 
-[AccountType]:https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#accounttype 
-[CreditType]:https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#credittype
-[Deal]:https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#deal
-[DealEquity]:https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#dealequity 
+[AccountType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#accounttype 
+[CreditType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#credittype
+[Deal]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#deal
+[DealEquity]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#dealequity 
 [Portfolio]: # 
 [PortfolioEquity]: # 
 [PortfolioEquityCreditBalance]: # 
