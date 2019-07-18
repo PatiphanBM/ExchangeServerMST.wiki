@@ -53,15 +53,15 @@ for login to DataServer
 |ClientName|String|Acquire client full name|
 |Currencies| List<_String_> |Not Use|
 |DemoAccount|Boolean |Demo account status |
-|Executions|List<_[Execution](Execution)_> | |
+|Executions|List<_[Execution][Execution]_> | |
 |LockPIN|Boolean | |
 |LockUser |Boolean | |
-|LoginResult |_[LoginResult](LoginResult)_| |
+|LoginResult |_[LoginResult][LoginResult]_| |
 |MessageError |String | |
-|Orders|List<_[NewOrderRequest](NewOrderRequest)_>|  |
+|Orders|List<_[NewOrderRequest][NewOrderRequest]_>|  |
 |PIN  | String | Acquire client a secret PIN |
 | ResetPassword | Boolean | Reset password status |
-| Symbols |List<_[Symbol](Symbol)_>|  |
+| Symbols |List<_[Symbol][Symbol]_>|  |
 
 **Example :**
 ```json5
@@ -92,22 +92,22 @@ for login to DataServer
 ## Account
 |  Field | Type |Description|
 |:-|:-|:-|
-| AccountType | _[AccountType](AccountType)_ | |
+| AccountType | _[AccountType][AccountType]_ | |
 | Balance | decimal | |
-| CreditType | _[CreditType](CreditType)_ | |
+| CreditType | _[CreditType][CreditType]_ | |
 | Currency | String | |
-| Deals | List <_[Deal](Deal)_> | |
-| DealsEquity |List <_[DealEquity](DealEquity)_> | |
-| DealsEquityCreditBalance | List <_[DealEquity](DealEquity)_>|
+| Deals | List <_[Deal][Deal]_> | |
+| DealsEquity |List <_[DealEquity][DealEquity]_> | |
+| DealsEquityCreditBalance | List <_[DealEquity][DealEquity]_>|
 | FullName | String | |
 | Name | String | |
-| Portfolio |List <_[Portfolio](Portfolio)_>| |
-| PortfolioEquity |List <_[PortfolioEquity](PortfolioEquity)_> | |
-| PortfolioEquityCreditBalance |List <_[PortfolioEquityCreditBalance](PortfolioEquityCreditBalance)_>
+| Portfolio |List <_[Portfolio][Portfolio]_>| |
+| PortfolioEquity |List <_[PortfolioEquity][PortfolioEquity]_> | |
+| PortfolioEquityCreditBalance |List <_[PortfolioEquityCreditBalance][PortfolioEquityCreditBalance]_>
  | |
-| PortfolioStatus |_[PortfolioStatus](PortfolioStatus)_ | |
-| PortfolioStatusEquity |_[PortfolioStatusEquity](PortfolioStatusEquity)_ |
-| PortfolioStatusEquityCreditBalance | _[PortfolioStatusEquityCreditBalance](PortfolioStatusEquityCreditBalance)_| |
+| PortfolioStatus |_[PortfolioStatus][PortfolioStatus]_ | |
+| PortfolioStatusEquity |_[PortfolioStatusEquity][PortfolioStatusEquity]_ |
+| PortfolioStatusEquityCreditBalance | _[PortfolioStatusEquityCreditBalance][PortfolioStatusEquityCreditBalance]_| |
 
 **Example :**
 ```json5
