@@ -11,7 +11,7 @@
 [Portfolio]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolio 
 [PortfolioEquity]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequity 
 [PortfolioEquityCreditBalance]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequitycreditbalance 
-[PortfolioStatus]: # 
+[PortfolioStatus]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatus 
 [PortfolioStatusEquity]: # 
 [PortfolioStatusEquityCreditBalance]: # 
 
@@ -270,3 +270,96 @@ for login to DataServer
 |TrusteeID|String|    |
 |Unrealize|decimal|    |
 |updateFlag|String|    |
+
+### PortfolioStatus
+|Field | Type | Description |
+|:-|:-|:-|
+|CallForce|decimal||
+|CallForceFlag|String||
+|CallMargin|decimal||
+|CallMarginMethod|String||
+|CashBalance|decimal||
+|Collateral|decimal||
+|CommVat|decimal||
+|Confirmedcomm|decimal||
+|CreditAvai|decimal||
+|CreditLimit|decimal||
+|CurEE|decimal||
+|CurEquity|decimal||
+|CurFM|decimal||
+|CurIM|decimal||
+|CurMM|decimal||
+|CurMTM|decimal||
+|CurSuperFM|decimal||
+|CurSuperIM|decimal||
+|CurSuperMM|decimal||
+|Custid|String||
+|Deposit|decimal||
+|FC_Collateral|decimal||
+|InitCashBalance|decimal||
+|MTMFlag|decimal||
+|MarginCalculation|String||
+|MinimumCash|decimal||
+|MTMFlag|String||
+|NonCashCollateral|decimal||
+|PendingComm|decimal||
+|PreEE|decimal||
+|PreEquity|decimal||
+|PreFM|decimal||
+|PreIM|decimal||
+|PreMM|decimal||
+|PreMTM|decimal||
+|PreSuperFM|decimal||
+|PreSuperIM|decimal||
+|PreSuperMM|decimal||
+|Premium|decimal||
+|ProfitLoss|decimal||
+|Withdrawal|decimal||
+
+**Example :**
+```json5
+{
+	"PortfolioStatus": {
+        "CalMarginMethod": "N",
+        "CallForce": 0,
+        "CallForceFlag": "",
+        "CallMargin": 0,
+        "CashBalance": 18035.89,
+        "Collateral": 0,
+        "CommVat": 0,
+        "Confirmedcomm": 0,
+        "CreditAvai": 100000,
+        "CreditLimit": 100000,
+        "CurEE": 18035.89,
+        "CurEquity": 18035.89,
+        "CurFM": 0,
+        "CurIM": 0,
+        "CurMM": 0,
+        "CurMTM": 0,
+        "CurSuperFM": 0,
+        "CurSuperIM": 0,
+        "CurSuperMM": 0,
+        "Custid": "85000420",
+        "Deposit": 0,
+        "FC_Collateral": 0,
+        "InitCashBalance": 18035.89,
+        "MTMFlag": "Y",
+        "MarginCalculation": "FSM",
+        "MinimumCash": 0,
+        "NonCashCollateral": 0,
+        "PendingComm": 0,
+        "PreEE": 18035.89,
+        "PreEquity": 18035.89,
+        "PreFM": 0,
+        "PreIM": 0,
+        "PreMM": 0,
+        "PreMTM": 0,
+        "PreSuperFM": 0,
+        "PreSuperIM": 0,
+        "PreSuperMM": 0,
+        "Premium": 0,
+        "ProfitLoss": 0,
+        "Withdrawal": 0
+      }
+}
+```
