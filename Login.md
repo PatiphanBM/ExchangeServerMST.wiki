@@ -8,7 +8,7 @@
 [CreditType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#credittype
 [Deal]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#deal
 [DealEquity]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#dealequity 
-[Portfolio]: # 
+[Portfolio]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolio 
 [PortfolioEquity]: # 
 [PortfolioEquityCreditBalance]: # 
 [PortfolioStatus]: # 
@@ -179,3 +179,47 @@ for login to DataServer
 |sumcomm| decimal| |
 |sumtradingfee| decimal| |
 |sumvat| decimal| |
+
+### Portfolio
+|Field | Type | Description |
+|:-|:-|:-|
+|ActualAmount     | decimal| |
+|ActualVolume     | decimal| |
+|AmountSettle     | decimal| |
+|AvailableVolume  | decimal| |
+|AvgPrice         | decimal| |
+|AvgPriceSettle   | decimal| |
+|BuyAmount		  | decimal| |
+|BuyAVG           | decimal| |
+|BuyCancleVolume  | decimal| |
+|BuyOrdVolume     | decimal| |
+|BuyVolume        | decimal| |
+|DailySettlementPrice| decimal| |
+|InstrumentSymbol |String| |
+|InstrumentType   |int| |
+|LastSale         |decimal| |
+|LastTradingData  |String| |
+|LongActQty       |decimal| |
+|Multiplier       |decimal| |
+|Open 1           |decimal| |
+|Open 2           |decimal| |
+|OpenN            |decimal| |
+|PrecentUnrealize |decimal| |
+|Prevsettlementprice|decimal| |
+|ProductGroup     |String| |
+|ProjectOpenPriceday|decimal| |
+|ProjectOpenPriceNight|decimal| |
+|RealCostAmount   |decimal| |
+|Realize          |decimal| |
+|RealizeSettle    |decimal| |
+|RN               |decimal| |
+|SellAmount       |decimal| |
+|SellAvg          |decimal| |
+|SellCancle       |decimal| |
+|SellOrdVolume    |decimal| |
+|ShortActQty      |decimal| |
+|StartAmount      |decimal| |
+|StartPosition    |decimal| |
+|StartPrice       |decimal| |
+|UnmatchVolume    |decimal| |
+|Unrealize        |decimal| |
