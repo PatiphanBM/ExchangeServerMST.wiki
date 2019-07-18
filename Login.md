@@ -1,4 +1,19 @@
-[]
+[Account]: #
+[Execution]: #
+[LoginResult]: #
+[NewOrderRequest]: #
+[Symbol]: #
+[AccountType]: # 
+[CreditType]: # 
+[Deal]: # 
+[DealEquity]: # 
+[Portfolio]: # 
+[PortfolioEquity]: # 
+[PortfolioEquityCreditBalance]: # 
+[PortfolioStatus]: # 
+[PortfolioStatusEquity]: # 
+[PortfolioStatusEquityCreditBalance]: # 
+
 ***
 for login to DataServer
 
@@ -31,21 +46,21 @@ for login to DataServer
 |  Field | Type |Description|
 |:-|:-|:-|
 | AcceptAgreement|Boolean|Accept agreement client status |
-|Accounts |List<[Account](Account)> |Accounts list of client|
+|Accounts |List<_[Account](Account)_> |Accounts list of client|
 |ActivateUser|Boolean|Active client status|
 |Authorization|String| |
 |ClientName|String|Acquire client full name|
-|Currencies|List<[String](#)> |Not Use|
+|Currencies| List<_String_> |Not Use|
 |DemoAccount|Boolean |Demo account status |
-|Executions|List<[Execution](Execution)> | |
+|Executions|List<_[Execution](Execution)_> | |
 |LockPIN|Boolean | |
 |LockUser |Boolean | |
-|LoginResult |[LoginResult](LoginResult)| |
+|LoginResult |_[LoginResult](LoginResult)_| |
 |MessageError |String | |
-|Orders|List<[NewOrderRequest](NewOrderRequest)>|  |
+|Orders|List<_[NewOrderRequest](NewOrderRequest)_>|  |
 |PIN  | String | Acquire client a secret PIN |
 | ResetPassword | Boolean | Reset password status |
-| Symbols |List<[Symbol](Symbol)>|  |
+| Symbols |List<_[Symbol](Symbol)_>|  |
 
 **Example :**
 ```json5
@@ -71,29 +86,29 @@ for login to DataServer
     "Symbols": [3336]
 }
 ```
-**File Example :** [UserLoginResponse.txt](#)
+**File Example :** [UserLoginResponse.txt](http://www.missionsoftwarethailand.com/documents/msg/UserLoginResponse.txt)
 
 ## Account
 |  Field | Type |Description|
 |:-|:-|:-|
-| AccountType | AccountType | |
+| AccountType | _[AccountType](AccountType)_ | |
 | Balance | decimal | |
-| CreditType | CreditType | |
+| CreditType | _[CreditType](CreditType)_ | |
 | Currency | String | |
-| Deals | List <[Deal](#)> | |
-| DealsEquity |List < DealEquity > | |
-| DealsEquityCreditBalance | List < DealEquity >|
+| Deals | List <_[Deal](Deal)_> | |
+| DealsEquity |List <_[DealEquity](DealEquity)_> | |
+| DealsEquityCreditBalance | List <_[DealEquity](DealEquity)_>|
 | FullName | String | |
 | Name | String | |
-| Portfolio |List < Portfolio >| |
-| PortfolioEquity |List < PortfolioEquity > | |
-| PortfolioEquityCreditBalance |List < PortfolioEquityCreditBalance >
+| Portfolio |List <_[Portfolio](Portfolio)_>| |
+| PortfolioEquity |List <_[PortfolioEquity](PortfolioEquity)_> | |
+| PortfolioEquityCreditBalance |List <_[PortfolioEquityCreditBalance](PortfolioEquityCreditBalance)_>
  | |
-| PortfolioStatus |PortfolioStatus | |
-| PortfolioStatusEquity |PortfolioStatusEquity |
-| PortfolioStatusEquityCreditBalance | PortfolioStatusEquityCreditBalance	| |
+| PortfolioStatus |_[PortfolioStatus](PortfolioStatus)_ | |
+| PortfolioStatusEquity |_[PortfolioStatusEquity](PortfolioStatusEquity)_ |
+| PortfolioStatusEquityCreditBalance | _[PortfolioStatusEquityCreditBalance](PortfolioStatusEquityCreditBalance)_| |
 
-**Exaple :**
+**Example :**
 ```json5
 {
  "Accounts": [
