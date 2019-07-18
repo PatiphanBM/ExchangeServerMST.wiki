@@ -1,4 +1,4 @@
-[account]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#account
+[Account]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#account
 [Execution]: #
 [LoginResult]: #
 [NewOrderRequest]: #
@@ -47,7 +47,7 @@ for login to DataServer
 |  Field | Type |Description|
 |:-|:-|:-|
 | AcceptAgreement|Boolean|Accept agreement client status |
-|Accounts |List<_[Account](Account)_> |Accounts list of client|
+|Accounts |List<_[Account][Account]_> |Accounts list of client|
 |ActivateUser|Boolean|Active client status|
 |Authorization|String| |
 |ClientName|String|Acquire client full name|
