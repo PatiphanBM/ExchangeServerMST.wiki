@@ -8,3 +8,6 @@
     - [Deal](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#deal)
     - [DealEquity](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#dealequity)
     - [Portfolio](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolio)
+    - [Portfolio](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolio) 
+    - [PortfolioEquity](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequity) 
+    - [PortfolioEquityCreditBalance](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequitycreditbalance)
