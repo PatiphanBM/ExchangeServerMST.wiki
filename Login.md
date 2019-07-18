@@ -134,3 +134,47 @@ for login to DataServer
     }]
 }
 ```
+### AccountType
+| Enum| Value|Description |
+|:- |:- |:-|
+| Derivative|0 | |
+|EquityCash|1 | |
+|EquityCashBalance|2 | |
+|EquityCreditBalance| 3| |
+
+### CreditType
+| Enum| Value|Description |
+|:- |:- |:-|
+| None | 0 |  |
+| Premium | 1 |  |
+| CreditBalance | 2 |  |
+
+### Deal
+|Field | Type | Description |
+|:-|:-|:-|
+|AvgPrice| decimal| |
+|CommByDeal| decimal| |
+|CommVatByDeal| decimal| |
+|InstruSymbol| String| |
+|MatchPrice| decimal| |
+|MathQty| decimal| |
+|OpenCloseFlag| String| |
+|OrderNo| decimal| |
+|Side| String| |
+|VatBydeal| decimal| |
+
+### DealEquity
+|Field | Type | Description |
+|:-|:-|:-|
+|confirmno| String| |
+|dealdate| String| |
+|dealprice| decimal| |
+|dealtime| String| |
+|dealvolume| decimal| |
+|orderno| String| |
+|RN| String| |
+|SecSymbol| String| |
+|sumclearingfee| decimal| |
+|sumcomm| decimal| |
+|sumtradingfee| decimal| |
+|sumvat| decimal| |
