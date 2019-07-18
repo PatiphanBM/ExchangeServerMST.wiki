@@ -3,18 +3,11 @@
 for login to DataServer
 
 # Message
-- id: 1 (number, required) - The unique identifier for a product
-- name: A green door (string, required)
-
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-
-    Sed sed lacus a arcu vehicula ultricies sed vel nibh. Mauris id cursus felis.
-
-    Interdum et malesuada fames ac ante ipsum primis in faucibus.
-
-    - unus
-    - duo
-    - tres
+|  field | Description  |   |   |   |
+|:-:|:-:|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
     - quattuor
 
 - price: 12.50 (number, required)
