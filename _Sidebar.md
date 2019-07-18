@@ -10,3 +10,4 @@
     - [Portfolio](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolio) 
     - [PortfolioEquity](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequity) 
     - [PortfolioEquityCreditBalance](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequitycreditbalance)
+    - [PortfolioStatus](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatus)
