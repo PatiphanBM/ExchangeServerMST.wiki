@@ -3,12 +3,8 @@
 for login to DataServer
 
 # Message
-|  field | Description  |   |   |   |
-|:-:|:-:|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-    - quattuor
-
-- price: 12.50 (number, required)
-- tags: home, green (array)
+|  field | type |Description|
+|---|---|---|
+|  EndMessage | Boolean  | -|
+|  MessageID | String | An unique identifier the client can generate to track the current request call |
+|  MessageType |  String | A message to classify current request call / response |
