@@ -9,8 +9,8 @@
 [Deal]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#deal
 [DealEquity]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#dealequity 
 [Portfolio]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolio 
-[PortfolioEquity]: # 
-[PortfolioEquityCreditBalance]: # 
+[PortfolioEquity]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequity 
+[PortfolioEquityCreditBalance]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequitycreditbalance 
 [PortfolioStatus]: # 
 [PortfolioStatusEquity]: # 
 [PortfolioStatusEquityCreditBalance]: # 
@@ -223,3 +223,50 @@ for login to DataServer
 |StartPrice       |decimal| |
 |UnmatchVolume    |decimal| |
 |Unrealize        |decimal| |
+
+### PortfolioEquity
+|Field | Type | Description |
+|:-|:-|:-|
+|AccountNo|String|    |
+|ActualVolume|decimal|    |
+|Amount|decimal| |
+|AvaiVolume|decimal|    |
+|AvgPrice|decimal| |
+|PercentUnrealize|decimal|    |
+|RN|String|    |
+|SecSymbol|String|    |
+|StartPrice|decimal|    |
+|StartVolume|decimal|    |
+|Stock_Type|String|    |
+|Stock_Type_Chart|String|    |
+|TodayRealize|decimal|    |
+|TrusteeId|String|    |
+|Unrealize|decimal|    |
+
+### PortfolioEquityCreditBalance
+|Field | Type | Description |
+|:-|:-|:-|
+|AccountNo|String|    |
+|ActualVolume|decimal|    |
+|AMOUNT|decimal|    |
+|AvailVolume|decimal|    |
+|AVG_COST|decimal|    |
+|AVGPRICE|decimal|    |
+|dealFlag|String|    |
+|GRADE|String|    |
+|LASTSALE|decimal|    |
+|MKT_VALUE|decimal|    |
+|MR|decimal|    |
+|PercentUnrealize|decimal|    |
+|RN|String|    |
+|Secsymbol|String|    |
+|StartClose|decimal|    |
+|STARTPRICE|decimal|    |
+|StartVolume|decimal|    |
+|STOCK_TYPE|String|    |
+|stock_type_char|String|    |
+|TODAYMARGIN|decimal|    |
+|TodayRealize|decimal|    |
+|TrusteeID|String|    |
+|Unrealize|decimal|    |
+|updateFlag|String|    |
