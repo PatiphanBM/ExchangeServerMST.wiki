@@ -116,8 +116,7 @@ Description : Header message for any request message/response message
 | Name | String | |
 | Portfolio |List <_[Portfolio][Portfolio]_>| |
 | PortfolioEquity |List <_[PortfolioEquity][PortfolioEquity]_> | |
-| PortfolioEquityCreditBalance |List <_[PortfolioEquityCreditBalance][PortfolioEquityCreditBalance]_>
- | |
+| PortfolioEquityCreditBalance |List <_[PortfolioEquityCreditBalance][PortfolioEquityCreditBalance]_>| |
 | PortfolioStatus |_[PortfolioStatus][PortfolioStatus]_ | |
 | PortfolioStatusEquity |_[PortfolioStatusEquity][PortfolioStatusEquity]_ |
 | PortfolioStatusEquityCreditBalance | _[PortfolioStatusEquityCreditBalance][PortfolioStatusEquityCreditBalance]_| |
