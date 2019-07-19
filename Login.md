@@ -35,7 +35,7 @@ Description : Header message for any request message/response message
 |:-|:-|:-|
 |  EndMessage | Boolean  | -|
 |  MessageID | String | An unique identifier the client can generate to track the current request call |
-|  MessageType |  Identify type of message |
+|  MessageType |String | Identify type of message |
 
 ## LoginRequest
 
@@ -76,7 +76,7 @@ Description : Header message for any request message/response message
 |Orders|List<_[NewOrderRequest][NewOrderRequest]_>|  |
 |PIN  | String | Acquire client a secret PIN |
 | ResetPassword | Boolean | Reset password status |
-| Symbols |List<_[Symbol][Symbol]_>|  |
+| Symbols |List<_[Symbol][Symbol]_>| List of symbol trade |
 
 **Example :**
 ```json5
