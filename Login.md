@@ -68,7 +68,7 @@ Description : Header message for any request message/response message
 |Currencies| List<_String_> |Not Use|
 |DemoAccount|Boolean |Demo account status |
 |Executions|List<_[Execution][Execution]_> | |
-|LockPIN|Boolean | |
+|LockPIN|Boolean | If true, Client can't place order|
 |LoginResult |_[LoginResult][LoginResult]_| |
 |MessageError |String | |
 |Orders|List<_[NewOrderRequest][NewOrderRequest]_>|  |
