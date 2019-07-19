@@ -1,8 +1,9 @@
 [Account]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#account
-[Execution]: #
-[LoginResult]: #
-[NewOrderRequest]: #
-[Symbol]: #
+[Execution]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#execution
+[LoginResult]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#loginresult
+[NewOrderRequest]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#neworderrequest
+[Symbol]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#symbol
+
 
 [AccountType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#accounttype 
 [CreditType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#credittype
@@ -20,7 +21,6 @@
 [OrderSystemType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordersystemtype
 [OrderType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordertype
 [Side]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#side
-[Symbol]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#symbol
 [TimeInForce]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#timeinforce
 
 ***
