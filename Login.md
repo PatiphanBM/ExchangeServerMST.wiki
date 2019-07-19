@@ -24,7 +24,7 @@
 [TimeInForce]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#timeinforce
 
 ***
-for login to DataServer
+For login to Exchange Server
 
 ## Message
 Description : Header message for any request message/response message
@@ -56,6 +56,8 @@ Description : Header message for any request message/response message
 **File Example :** [LoginRequest.txt](http://www.missionsoftwarethailand.com/documents/msg/loginrequest.txt)
 
 ##  UserLoginResponse
+
+
 |  Field | Type |Description|
 |:-|:-|:-|
 | AcceptAgreement|Boolean|Accept agreement client status |
@@ -67,7 +69,6 @@ Description : Header message for any request message/response message
 |DemoAccount|Boolean |Demo account status |
 |Executions|List<_[Execution][Execution]_> | |
 |LockPIN|Boolean | |
-|LockUser |Boolean | |
 |LoginResult |_[LoginResult][LoginResult]_| |
 |MessageError |String | |
 |Orders|List<_[NewOrderRequest][NewOrderRequest]_>|  |
@@ -147,7 +148,7 @@ Description : Header message for any request message/response message
     }]
 }
 ```
-![get_Acc_info](https://imgbb.me/images/2019/07/19/Account-Diagram.jpg)
+![get_Acc_info](https://imgbb.me/images/2019/07/19/Account-Diagram-1.jpg)
 
 ### AccountType
 | Enum| Value|Description |
