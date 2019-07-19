@@ -108,20 +108,20 @@ Description : Header message for any request message/response message
 |  Field | Type |Description|
 |:-|:-|:-|
 | AccountType | _[AccountType][AccountType]_ |Identify for support market trade |
-| Balance | decimal | |
-| CreditType | _[CreditType][CreditType]_ | |
-| Currency | String | |
-| Deals | List <_[Deal][Deal]_> | |
-| DealsEquity |List <_[DealEquity][DealEquity]_> | |
-| DealsEquityCreditBalance | List <_[DealEquity][DealEquity]_>|
-| FullName | String | |
-| Name | String | |
-| Portfolio |List <_[Portfolio][Portfolio]_>| |
-| PortfolioEquity |List <_[PortfolioEquity][PortfolioEquity]_> | |
-| PortfolioEquityCreditBalance |List <_[PortfolioEquityCreditBalance][PortfolioEquityCreditBalance]_>| |
-| PortfolioStatus |_[PortfolioStatus][PortfolioStatus]_ | |
-| PortfolioStatusEquity |_[PortfolioStatusEquity][PortfolioStatusEquity]_ |
-| PortfolioStatusEquityCreditBalance | _[PortfolioStatusEquityCreditBalance][PortfolioStatusEquityCreditBalance]_| |
+| Balance | decimal |Not use |
+| CreditType | _[CreditType][CreditType]_ |Type of balance |
+| Currency | String | Not use|
+| Deals | List <_[Deal][Deal]_> | Report trade summary for Account derivative|
+| DealsEquity |List <_[DealEquity][DealEquity]_> |Report trade summary for Account equity |
+| DealsEquityCreditBalance | List <_[DealEquity][DealEquity]_>|Report trade summary for Account equity + credit balance|
+| FullName | String | Description account type|
+| Name | String | Account number|
+| Portfolio |List <_[Portfolio][Portfolio]_>| Portfolio/Position for derivative|
+| PortfolioEquity |List <_[PortfolioEquity][PortfolioEquity]_> | Portfolio/Position for equity|
+| PortfolioEquityCreditBalance |List <_[PortfolioEquityCreditBalance][PortfolioEquityCreditBalance]_>|Portfolio/Position for equity + credit balance|
+| PortfolioStatus |_[PortfolioStatus][PortfolioStatus]_ |Balance info for derivative |
+| PortfolioStatusEquity |_[PortfolioStatusEquity][PortfolioStatusEquity]_ |Balance info for equity|
+| PortfolioStatusEquityCreditBalance | _[PortfolioStatusEquityCreditBalance][PortfolioStatusEquityCreditBalance]_|Balance info for equity + credit balance |
 
 **Example :**
 ```json5
