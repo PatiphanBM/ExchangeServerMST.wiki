@@ -27,13 +27,17 @@
 for login to DataServer
 
 ## Message
+Description : Header message for any request message/response message
+
 |  Field | Type |Description|
 |:-|:-|:-|
 |  EndMessage | Boolean  | -|
 |  MessageID | String | An unique identifier the client can generate to track the current request call |
-|  MessageType |  String | A message to classify current request call / response |
+|  MessageType |  Identify type of message |
 
 ## LoginRequest
+
+
 |  Field | Type |Description|
 |:-|:-|:-|
 | Password | String | Assigns "Password" |
