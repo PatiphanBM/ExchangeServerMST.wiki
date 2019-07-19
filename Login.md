@@ -470,3 +470,116 @@ for login to DataServer
 |PendingCancelled|8||
 |None|9||
 |PendingReplace|10||
+
+## LoginResult
+|Enum | Value | Description |
+|:-|:-|:-|
+|OK|0||
+|InvalidCredentials|1||
+|AlreadyLogged|2||
+|InternalError|3||
+|LockUser|4||
+|UnactivateUser|5||
+|Unaffective|6||
+
+## NewOrderRequest
+|Field | Type | Description |
+|:-|:-|:-|
+|Account|String||
+|ActivationTime|DateTime||
+|BreakEven|decimal||
+|ExpirationDate|DateTime||
+|IceBerg|long||
+|ID|String||
+|LimitPrice|decimal||
+|MagicNumber|decimal||
+|OrderIDFreewill|String||
+|OrderSystemType|_[OrderSystemType][OrderSystemType]_||
+|OrderType|_[OrderType][OrderType]_||
+|Quantity|long||
+|SessSubID|String||
+|Side|_[Side][Side]_||
+|StopCondition|String||
+|StoplossPrice|decimal||
+|StopPrice|decimal||
+|StopSymbol|String||
+|Symbol|_[Symbol][Symbol]_||
+|TakeProfitPrice|decimal||
+|Time|DateTime||
+|TimeInForce|_[TimeInForce][TimeInForce]_||
+|TrailingStep|decimal||
+|TrustID|String||
+
+### OrderSystemType
+|Enum | Value | Description |
+|:-|:-|:-|
+|InternetTrade|0||
+|ProgramTrade|1||
+
+### OrderType
+|Enum | Value | Description |
+|:-|:-|:-|
+|Market|0||
+|Stop|1||
+|Limit|2||
+|StopLimit|3||
+|MKT|4||
+|MTL|5||
+|ATO|6||
+|ATC|7||
+
+### Side
+|Enum | Value | Description |
+|:-|:-|:-|
+|Buy|0||
+|Sell|1||
+|Long|2||
+|Short|3||
+|CloseLong|4||
+|CloseShot|5||
+
+### TimeInForce
+|Enum | Value | Description |
+|:-|:-|:-|
+|DAY|0||
+|GTC|1||
+|GTD|2||
+|FOK|3||
+|AON|4 ||
+|IOC|5||
+|AUT|6||
+|TIME|7||
+|SESS|8||
+|MP|9||
+|ATO|10||
+|ATC|11||
+|NONE|12||
+
+### Symbol
+|Field | Type | Description |
+|:-|:-|:-|
+|Currency|String||
+|Exchange|String||
+|Name|String||
+
+**Example :**
+```json5
+{
+	"Symbols": [
+    {
+      "Currency": "THB",
+      "Exchange": "EQUITY",
+      "Name": "PTT"
+    },
+    {
+      "Currency": "THB",
+      "Exchange": "DERIVATIVE",
+      "Name": "S50U19"
+    },
+    {
+      "Currency": "THB",
+      "Exchange": "EQUITY",
+      "Name": "AOT-F"
+    }]
+}
+```
