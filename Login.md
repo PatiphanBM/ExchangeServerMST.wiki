@@ -81,7 +81,7 @@ for login to DataServer
     "Accounts": [3],
     "ActivateUser": true,
     "Authorization": null,
-    "ClientName": "MR. CHANIN TORUT",
+    "ClientName": "MR. X",
     "Currencies": [0],
     "DemoAccount": false,
     "Executions": [0],
@@ -100,7 +100,7 @@ for login to DataServer
 ## Account
 |  Field | Type |Description|
 |:-|:-|:-|
-| AccountType | _[AccountType][AccountType]_ | |
+| AccountType | _[AccountType][AccountType]_ |Identify for support market trade |
 | Balance | decimal | |
 | CreditType | _[CreditType][CreditType]_ | |
 | Currency | String | |
