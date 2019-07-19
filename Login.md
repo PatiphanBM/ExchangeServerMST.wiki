@@ -434,13 +434,13 @@ for login to DataServer
 |UpdateFlag|String||
 |Withdrawal|decimal||
 
-### Currency (Not Use)
+## Currency (Not Use)
 |Field | Type | Description |
 |:-|:-|:-|
 |Multiplier|decimal||
 |Name|String||
 
-### Execution
+## Execution
 |Field | Type | Description |
 |:-|:-|:-|
 |AverrageFillPrice|decimal||
