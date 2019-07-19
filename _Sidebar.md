@@ -11,3 +11,17 @@
     - [PortfolioEquity](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequity) 
     - [PortfolioEquityCreditBalance](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequitycreditbalance)
     - [PortfolioStatus](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatus)
+    - [PortfolioStatusEquity](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatusequity)
+    - [PortfolioStatusEquityCreditBalance](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatusequitycreditbalance)
+  - [Currency (Not Use)](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#currency-not-use)
+  - [Execution](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#execution)
+    - [Status](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#status)
+  - [LoginResult](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#loginresult)
+  - [NewOrderRequest](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#neworderrequest)
+    - [OrderSystemType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordersystemtype)
+    - [OrderType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordertype)
+    - [Side](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#side)
+    - [TimeInForce](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#timeinforce)
+  - [Symbol](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#symbol)
+
+
