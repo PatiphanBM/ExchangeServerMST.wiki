@@ -16,7 +16,12 @@
 [PortfolioStatusEquityCreditBalance]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatusequitycreditbalance
 
 [Status]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#status 
+
+[OrderSystemType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordersystemtype
+[OrderType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordertype
+[Side]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#side
 [Symbol]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#symbol
+[TimeInForce]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#timeinforce
 
 ***
 for login to DataServer
