@@ -65,7 +65,6 @@ Description : Header message for any request message/response message
 | AcceptAgreement|Boolean|Accept agreement client status |
 |Accounts |List<_[Account][Account]_> |Accounts list of client|
 |ActivateUser|Boolean|Active client status|
-|Authorization|String| |
 |ClientName|String|Acquire client full name|
 |Currencies| List<_String_> |Not Use|
 |DemoAccount|Boolean |Demo account status |
