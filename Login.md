@@ -487,13 +487,13 @@ Description : Header message for any request message/response message
 ## LoginResult
 |Enum | Value | Description |
 |:-|:-|:-|
-|OK|0||
-|InvalidCredentials|1||
-|AlreadyLogged|2||
-|InternalError|3||
-|LockUser|4||
-|UnactivateUser|5||
-|Unaffective|6||
+|OK|0|Login complete|
+|InvalidCredentials|1|Invalid user name or password|
+|AlreadyLogged|2|User logged from another location, please try later|
+|InternalError|3|Internal error in service, please try to login later|
+|LockUser|4|User is locked, please contact support|
+|UnactivateUser|5|User is not activated, please contact support|
+|Unaffective|6|User is not affected, please contact support|
 
 ## NewOrderRequest
 |Field | Type | Description |
