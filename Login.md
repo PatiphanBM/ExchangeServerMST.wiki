@@ -13,7 +13,9 @@
 [PortfolioEquityCreditBalance]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequitycreditbalance 
 [PortfolioStatus]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatus 
 [PortfolioStatusEquity]: # 
-[PortfolioStatusEquityCreditBalance]: # 
+[PortfolioStatusEquityCreditBalance]: #
+
+[Status]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#status  
 
 ***
 for login to DataServer
@@ -363,3 +365,108 @@ for login to DataServer
       }
 }
 ```
+### PortfolioStatusEquity
+|Field | Type | Description |
+|:-|:-|:-|
+|AccountNo|String| |
+|AP|decimal| |
+|AP_Trade|decimal| |
+|AR|decimal| |
+|AR_Trade|decimal| |
+|BuyCredit|decimal| |
+|CashBalance|decimal| |
+|Credit_Type|String| |
+|CreditLimit|decimal| |
+|RN|String| |
+|TotalBuy_match|decimal| |
+|TotalBuy_unmatch|decimal| |
+|TraderId|String| |
+
+### PortfolioStatusEquityCreditBalance
+|Field | Type | Description |
+|:-|:-|:-|
+|Action|String||
+|AP|decimal||
+|AP_T1|decimal||
+|AP_T2|decimal||
+|AR|decimal||
+|AR_T1|decimal||
+|AR_T2|decimal||
+|Asset|decimal||
+|BMV|decimal||
+|BorrowMR|decimal||
+|brk_call_lmv|decimal||
+|brk_call_smv|decimal||
+|brk_sell_lmv|decimal||
+|brk_sell_smv|decimal||
+|BuyCredit|decimal||
+|BuyUnmatch|decimal||
+|Call_Force|decimal||
+|Call_Margin|decimal||
+|CashBalance|decimal||
+|Collat|decimal||
+|CreditLimit|decimal||
+|CUST_ID|String||
+|Debt|decimal||
+|DelFlag|String||
+|EE|decimal||
+|EE_1|decimal||
+|EE_50|decimal||
+|EE_60|decimal||
+|EE_70|decimal||
+|EE_MTM|decimal||
+|EE_MTM50|decimal||
+|EE_MTM60|decimal||
+|EE_MTM70|decimal||
+|equity|decimal||
+|Equity_Haircut|decimal||
+|Liability|decimal||
+|LMV|decimal||
+|LMV_Haircut|decimal||
+|MR|decimal||
+|PC|String||
+|PP|decimal||
+|RN|String||
+|SellMr|decimal||
+|SellUnmatch|decimal||
+|SMV|decimal||
+|TraderID|String||
+|UpdateFlag|String||
+|Withdrawal|decimal||
+
+### Currency (Not Use)
+|Field | Type | Description |
+|:-|:-|:-|
+|Multiplier|decimal||
+|Name|String||
+
+### Execution
+|Field | Type | Description |
+|:-|:-|:-|
+|AverrageFillPrice|decimal||
+|CancelledQuantity|long||
+|FilledQuantity|long||
+|LastOderID|String||
+|LastPrice|decimal||
+|LastQuantity|long||
+|LeaveQuantity|long||
+|Message|String||
+|OderID|String||
+|Status|_[Status][Status]_||
+|Time|DateTime||
+|TrustID|String||
+
+### Status
+|Enum | Value | Description |
+|:-|:-|:-|
+|Opened|0||
+|Activated|1||
+|PartialFilled|2||
+|Filled|3||
+|Done|4||
+|Rejected|5||
+|Cancelled|6||
+|Expiried|7||
+|PendingCancelled|8||
+|None|9||
+|PendingReplace|10||
