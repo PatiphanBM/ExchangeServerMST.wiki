@@ -12,10 +12,11 @@
 [PortfolioEquity]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequity 
 [PortfolioEquityCreditBalance]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolioequitycreditbalance 
 [PortfolioStatus]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatus 
-[PortfolioStatusEquity]: # 
-[PortfolioStatusEquityCreditBalance]: #
+[PortfolioStatusEquity]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatusequity 
+[PortfolioStatusEquityCreditBalance]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatusequitycreditbalance
 
-[Status]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#status  
+[Status]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#status 
+[Symbol]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#symbol
 
 ***
 for login to DataServer
