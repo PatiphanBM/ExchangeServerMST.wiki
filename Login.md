@@ -143,6 +143,8 @@ for login to DataServer
     }]
 }
 ```
+![get_Acc_info](https://imgbb.me/images/2019/07/19/Account-Diagram.jpg)
+
 ### AccountType
 | Enum| Value|Description |
 |:- |:- |:-|
