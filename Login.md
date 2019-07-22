@@ -332,14 +332,10 @@ Description : Header message for any request message/response message
 |Withdrawal|decimal||
 
 **Example :**
+
 Derivative
 ![derivative_exaple](https://i.ibb.co/mSFDMh9/De.png)
-EquityCash
-![EquityCash_exaple](https://i.ibb.co/vcfLW4k/EqCa.png)
-EquityCreditBalance
-![EquityCreditBalance_exaple](https://i.ibb.co/hXvGYdV/EqCrBa.png)
-EquityCashBalance
-![EquityCashBalance_exaple](https://i.ibb.co/4MTT2jz/EqCaBa.png)
+
 ```json5
 {
 	"PortfolioStatus": {
@@ -403,6 +399,13 @@ EquityCashBalance
 |TotalBuy_unmatch|decimal| |
 |TraderId|String| |
 
+**Example :**
+
+EquityCash
+![EquityCash_exaple](https://i.ibb.co/vcfLW4k/EqCa.png)
+EquityCashBalance
+![EquityCashBalance_exaple](https://i.ibb.co/4MTT2jz/EqCaBa.png)
+
 ### PortfolioStatusEquityCreditBalance
 |Field | Type | Description |
 |:-|:-|:-|
@@ -454,6 +457,11 @@ EquityCashBalance
 |TraderID|String||
 |UpdateFlag|String||
 |Withdrawal|decimal||
+
+**Example :**
+
+EquityCreditBalance
+![EquityCreditBalance_exaple](https://i.ibb.co/hXvGYdV/EqCrBa.png)
 
 ## Currency (Not Use)
 |Field | Type | Description |
