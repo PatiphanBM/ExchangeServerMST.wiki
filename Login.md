@@ -467,9 +467,8 @@ Description : Header message for any request message/response message
 ## NewOrderRequest
 |Field | Type | Description |
 |:-|:-|:-|
-|ID|String||
+|ID|String|Uniq order ID|
 |Account|String||
-|ActivationTime|DateTime||
 |BreakEven|decimal||
 |ExpirationDate|DateTime||
 |IceBerg|long||
