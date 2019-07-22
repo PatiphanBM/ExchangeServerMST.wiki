@@ -299,7 +299,7 @@ Description : Header message for any request message/response message
 |Confirmedcomm|decimal||
 |CreditAvai|decimal||
 |CreditLimit|decimal||
-|CurEE|decimal||
+|CurEE|decimal|EE|
 |CurEquity|decimal||
 |CurFM|decimal||
 |CurIM|decimal||
@@ -332,6 +332,7 @@ Description : Header message for any request message/response message
 |Withdrawal|decimal||
 
 **Example :**
+![port_status](https://imgbb.me/images/2019/07/22/Screenshot-2562-07-22-at-11.11.41.png)
 ```json5
 {
 	"PortfolioStatus": {
