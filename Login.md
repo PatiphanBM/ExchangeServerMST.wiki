@@ -453,37 +453,6 @@ Description : Header message for any request message/response message
 |Multiplier|decimal||
 |Name|String||
 
-## Execution
-|Field | Type | Description |
-|:-|:-|:-|
-|AverrageFillPrice|decimal||
-|CancelledQuantity|long||
-|FilledQuantity|long||
-|LastOderID|String||
-|LastPrice|decimal||
-|LastQuantity|long||
-|LeaveQuantity|long||
-|Message|String||
-|OderID|String||
-|Status|_[Status][Status]_||
-|Time|DateTime||
-|TrustID|String||
-
-### Status
-|Enum | Value | Description |
-|:-|:-|:-|
-|Opened|0||
-|Activated|1||
-|PartialFilled|2||
-|Filled|3||
-|Done|4||
-|Rejected|5||
-|Cancelled|6||
-|Expiried|7||
-|PendingCancelled|8||
-|None|9||
-|PendingReplace|10||
-
 ## LoginResult
 |Enum | Value | Description |
 |:-|:-|:-|
@@ -521,6 +490,22 @@ Description : Header message for any request message/response message
 |Time|DateTime||
 |TimeInForce|_[TimeInForce][TimeInForce]_||
 |TrailingStep|decimal||
+|TrustID|String||
+
+## Execution
+|Field | Type | Description |
+|:-|:-|:-|
+|AverrageFillPrice|decimal||
+|CancelledQuantity|long||
+|FilledQuantity|long||
+|LastOderID|String||
+|LastPrice|decimal||
+|LastQuantity|long||
+|LeaveQuantity|long||
+|Message|String||
+|OderID|String||
+|Status|_[Status][Status]_||
+|Time|DateTime||
 |TrustID|String||
 
 ### OrderSystemType
@@ -567,6 +552,21 @@ Description : Header message for any request message/response message
 |ATO|10||
 |ATC|11||
 |NONE|12||
+
+### Status
+|Enum | Value | Description |
+|:-|:-|:-|
+|Opened|0||
+|Activated|1||
+|PartialFilled|2||
+|Filled|3||
+|Done|4||
+|Rejected|5||
+|Cancelled|6||
+|Expiried|7||
+|PendingCancelled|8||
+|None|9||
+|PendingReplace|10||
 
 ### Symbol
 |Field | Type | Description |
