@@ -151,6 +151,7 @@ Description : Header message for any request message/response message
 ![get_Acc_info](https://imgbb.me/images/2019/07/19/Account-Diagram-1.jpg)
 
 ### AccountType
+Identify for support market trade
 | Enum| Value|Description |
 |:- |:- |:-|
 | Derivative|0 | |
@@ -159,6 +160,7 @@ Description : Header message for any request message/response message
 |EquityCreditBalance| 3| |
 
 ### CreditType
+Type of balance
 | Enum| Value|Description |
 |:- |:- |:-|
 | None | 0 |  |
@@ -166,6 +168,7 @@ Description : Header message for any request message/response message
 | CreditBalance | 2 |  |
 
 ### Deal
+Report trade summary for Account derivative
 |Field | Type | Description |
 |:-|:-|:-|
 |AvgPrice| decimal| |
@@ -180,6 +183,7 @@ Description : Header message for any request message/response message
 |VatBydeal| decimal| |
 
 ### DealEquity
+Report trade summary for Account equity
 |Field | Type | Description |
 |:-|:-|:-|
 |confirmno| String| |
@@ -196,6 +200,7 @@ Description : Header message for any request message/response message
 |sumvat| decimal| |
 
 ### Portfolio
+Portfolio/Position for derivative
 |Field | Type | Description |
 |:-|:-|:-|
 |ActualAmount     | decimal| |
@@ -240,6 +245,7 @@ Description : Header message for any request message/response message
 |Unrealize        |decimal| |
 
 ### PortfolioEquity
+Portfolio/Position for equity
 |Field | Type | Description |
 |:-|:-|:-|
 |AccountNo|String|    |
@@ -259,6 +265,7 @@ Description : Header message for any request message/response message
 |Unrealize|decimal|    |
 
 ### PortfolioEquityCreditBalance
+Portfolio/Position for equity + credit balance
 |Field | Type | Description |
 |:-|:-|:-|
 |AccountNo|String|    |
@@ -287,6 +294,7 @@ Description : Header message for any request message/response message
 |updateFlag|String|    |
 
 ### PortfolioStatus
+Balance info for derivative
 |Field | Type | Description |
 |:-|:-|:-|
 |CallForce|decimal||
@@ -383,6 +391,7 @@ Derivative
 }
 ```
 ### PortfolioStatusEquity
+Balance info for equity
 |Field | Type | Description |
 |:-|:-|:-|
 |AccountNo|String| |
@@ -407,6 +416,7 @@ EquityCashBalance
 ![EquityCashBalance_exaple](https://i.ibb.co/4MTT2jz/EqCaBa.png)
 
 ### PortfolioStatusEquityCreditBalance
+Balance info for equity + credit balance
 |Field | Type | Description |
 |:-|:-|:-|
 |Action|String||
