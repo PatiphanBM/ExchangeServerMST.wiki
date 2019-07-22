@@ -445,13 +445,13 @@ Balance info for equity + credit balance
 |brk_call_smv|decimal||
 |brk_sell_lmv|decimal||
 |brk_sell_smv|decimal||
-|BuyCredit|decimal||
+|BuyCredit|decimal|Line|
 |BuyUnmatch|decimal||
 |Call_Force|decimal||
 |Call_Margin|decimal||
-|CashBalance|decimal||
+|CashBalance|decimal|Cash|
 |Collat|decimal||
-|CreditLimit|decimal||
+|CreditLimit|decimal|Credit|
 |CUST_ID|String||
 |Debt|decimal||
 |DelFlag|String||
