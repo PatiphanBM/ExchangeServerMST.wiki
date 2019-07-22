@@ -332,7 +332,14 @@ Description : Header message for any request message/response message
 |Withdrawal|decimal||
 
 **Example :**
-![port_status](https://imgbb.me/images/2019/07/22/Screenshot-2562-07-22-at-11.11.41.png)
+Derivative
+![derivative_exaple](https://imgbb.me/i/tFLzI)
+EquityCash
+![EquityCash_exaple](https://imgbb.me/i/tFLzIhttps://imgbb.me/i/tFWFJ)
+EquityCreditBalance
+![EquityCreditBalance_exaple](https://imgbb.me/i/tFEe4)
+EquityCashBalance
+![EquityCashBalance_exaple](https://imgbb.me/i/tFJTg)
 ```json5
 {
 	"PortfolioStatus": {
