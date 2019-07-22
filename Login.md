@@ -313,10 +313,10 @@ Balance info for derivative
 |Collateral|decimal||
 |CommVat|decimal||
 |Confirmedcomm|decimal||
-|CreditAvai|decimal||
+|CreditAvai|decimal|Line|
 |CreditLimit|decimal||
 |CurEE|decimal|EE|
-|CurEquity|decimal||
+|CurEquity|decimal|Equity|
 |CurFM|decimal||
 |CurIM|decimal||
 |CurMM|decimal||
@@ -408,10 +408,10 @@ Balance info for equity
 |AP_Trade|decimal| |
 |AR|decimal| |
 |AR_Trade|decimal| |
-|BuyCredit|decimal| |
-|CashBalance|decimal| |
+|BuyCredit|decimal|Line|
+|CashBalance|decimal|Cash|
 |Credit_Type|String| |
-|CreditLimit|decimal| |
+|CreditLimit|decimal|Credit|
 |RN|String| |
 |TotalBuy_match|decimal| |
 |TotalBuy_unmatch|decimal| |
