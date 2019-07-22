@@ -333,13 +333,13 @@ Description : Header message for any request message/response message
 
 **Example :**
 Derivative
-![derivative_exaple](https://imgbb.me/i/tFLzI)
+![derivative_exaple](https://i.ibb.co/mSFDMh9/De.png)
 EquityCash
-![EquityCash_exaple](https://imgbb.me/i/tFLzIhttps://imgbb.me/i/tFWFJ)
+![EquityCash_exaple](https://i.ibb.co/vcfLW4k/EqCa.png)
 EquityCreditBalance
-![EquityCreditBalance_exaple](https://imgbb.me/i/tFEe4)
+![EquityCreditBalance_exaple](https://i.ibb.co/hXvGYdV/EqCrBa.png)
 EquityCashBalance
-![EquityCashBalance_exaple](https://imgbb.me/i/tFJTg)
+![EquityCashBalance_exaple](https://i.ibb.co/4MTT2jz/EqCaBa.png)
 ```json5
 {
 	"PortfolioStatus": {
