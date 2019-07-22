@@ -45,7 +45,7 @@ Description : Header message for any request message/response message
 | Password | String | Assigns "Password" |
 | UserName | String | Assigns "Username" |
 
-**Exaple :**
+**Example : LoginRequest**
 ```json5
 {
     "EndMessage": false,
@@ -77,7 +77,7 @@ Description : Header message for any request message/response message
 | ResetPassword | Boolean | Reset password status |
 | Symbols |List<_[Symbol][Symbol]_>| List of symbol trade |
 
-**Example :**
+**Example : UserLoginResponse**
 ```json5
 {
     "EndMessage": false,
@@ -122,7 +122,7 @@ Description : Header message for any request message/response message
 | PortfolioStatusEquity |_[PortfolioStatusEquity][PortfolioStatusEquity]_ |Balance info for equity|
 | PortfolioStatusEquityCreditBalance | _[PortfolioStatusEquityCreditBalance][PortfolioStatusEquityCreditBalance]_|Balance info for equity + credit balance |
 
-**Example :**
+**Example : Account Response**
 ```json5
 {
  "Accounts": [
@@ -347,10 +347,12 @@ Balance info for derivative
 |ProfitLoss|decimal||
 |Withdrawal|decimal||
 
-**Example :**
+**Example : PortfolioStatus**
 
 Derivative
 ![derivative_exaple](https://i.ibb.co/mSFDMh9/De.png)
+
+PortfolioStatus Response
 
 ```json5
 {
@@ -417,7 +419,7 @@ Balance info for equity
 |TotalBuy_unmatch|decimal| |
 |TraderId|String| |
 
-**Example :**
+**Example : PortfolioStatusEquity**
 
 EquityCash
 ![EquityCash_exaple](https://i.ibb.co/vcfLW4k/EqCa.png)
@@ -478,7 +480,7 @@ Balance info for equity + credit balance
 |UpdateFlag|String||
 |Withdrawal|decimal||
 
-**Example :**
+**Example : PortfolioStatusEquityCreditBalance**
 
 EquityCreditBalance
 ![EquityCreditBalance_exaple](https://i.ibb.co/hXvGYdV/EqCrBa.png)
@@ -610,7 +612,7 @@ EquityCreditBalance
 |Exchange|String||
 |Name|String||
 
-**Example :**
+**Example : Symbol Response**
 ```json5
 {
 	"Symbols": [
