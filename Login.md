@@ -151,8 +151,8 @@ Description : Header message for any request message/response message
 ![get_Acc_info](https://imgbb.me/images/2019/07/19/Account-Diagram-1.jpg)
 
 ### AccountType
-
 Identify for support market trade
+
 | Enum| Value|Description |
 |:- |:- |:-|
 | Derivative|0 | |
