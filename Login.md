@@ -467,12 +467,12 @@ Description : Header message for any request message/response message
 ## NewOrderRequest
 |Field | Type | Description |
 |:-|:-|:-|
+|ID|String||
 |Account|String||
 |ActivationTime|DateTime||
 |BreakEven|decimal||
 |ExpirationDate|DateTime||
 |IceBerg|long||
-|ID|String||
 |LimitPrice|decimal||
 |MagicNumber|decimal||
 |OrderIDFreewill|String||
