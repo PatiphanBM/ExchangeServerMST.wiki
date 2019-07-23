@@ -110,6 +110,10 @@ Portfolio/Position for equity + credit balance
 ![Proc_real](https://i.ibb.co/R62RP9B/flow-process-realtime.jpg)
 
 **How to calculate Unrealized**
+
 %Unrealized = ((Mkt Price - Average) x 100) / Average 
-Unrealized case Derivative : Unrealized = (Mkt Price - Average) * Actual Vol
-Unrealized case Equity : Unrealized = (Mkt Price - Average) * Actual Vol * Multiplier  
+Unrealized case Equity : Unrealized = (Mkt Price - Average) * Actual Vol
+Unrealized case Derivative : Unrealized = (Mkt Price - Average) * Actual Vol * Multiplier  
+
+Market Value case Equity : Market Value = Market Price * Actual Vol
+Market Value case Derivative : Market Value = Market Price * Actual Vol * Multiplier
