@@ -12,7 +12,7 @@ Portfolio/Position for derivative
 |AvailableVolume  | decimal|Avail Vol|
 |AvgPrice         | decimal|Average(Cost)|
 |AvgPriceSettle   | decimal| |
-|BuyAmount		  | decimal| |
+|BuyAmount	  | decimal| |
 |BuyAVG           | decimal| |
 |BuyCancleVolume  | decimal| |
 |BuyOrdVolume     | decimal| |
@@ -104,3 +104,5 @@ Portfolio/Position for equity + credit balance
 
 **Reference Image : PortfolioEquity and PortfolioEquityCreditBalance**
 ![port_eq](https://i.ibb.co/gWk6ygG/portEq.png)
+![](https://i.ibb.co/5F4g7Fv/flow-subscribe-realtime.jpg)
+![](https://i.ibb.co/R62RP9B/flow-process-realtime.jpg)
