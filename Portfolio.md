@@ -23,7 +23,7 @@ Portfolio/Position for derivative
 |LastSale         |decimal|Mkt Price|
 |LastTradingData  |String| |
 |LongActQty       |decimal| |
-|Multiplier       |decimal|Market Value|
+|Multiplier       |decimal|Use for calculate Unrealized|
 |Open 1           |decimal| |
 |Open 2           |decimal| |
 |OpenN            |decimal| |
@@ -104,5 +104,12 @@ Portfolio/Position for equity + credit balance
 
 **Reference Image : PortfolioEquity and PortfolioEquityCreditBalance**
 ![port_eq](https://i.ibb.co/gWk6ygG/portEq.png)
-![](https://i.ibb.co/5F4g7Fv/flow-subscribe-realtime.jpg)
-![](https://i.ibb.co/R62RP9B/flow-process-realtime.jpg)
+
+![Sub_real](https://i.ibb.co/5F4g7Fv/flow-subscribe-realtime.jpg)
+
+![Proc_real](https://i.ibb.co/R62RP9B/flow-process-realtime.jpg)
+
+**How to calculate Unrealized**
+%Unrealized = ((Mkt Price - Average) x 100) / Average 
+Unrealized case Derivative : Unrealized = (Mkt Price - Average) * Actual Vol
+Unrealized case Equity : Unrealized = (Mkt Price - Average) * Actual Vol * Multiplier  
