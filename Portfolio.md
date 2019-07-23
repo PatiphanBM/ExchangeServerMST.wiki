@@ -118,5 +118,4 @@ Unrealized case Derivative : Unrealized = (Mkt Price - Average) * Actual Vol * M
 
 Market Value case Equity : Market Value = Market Price * Actual Vol
 Market Value case Derivative : Market Value = Market Price * Actual Vol * Multiplier 
-
 ```
