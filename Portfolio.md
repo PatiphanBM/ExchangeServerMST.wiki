@@ -46,6 +46,8 @@ Portfolio/Position for derivative
 |UnmatchVolume    |decimal| |
 |Unrealize        |decimal|Unrealized|
 
+Get from [PortfolioStatus](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatus)
+
 **Reference Image : Portfolio**
 
 ![port_tfex](https://imgbb.me/images/2019/07/23/portTFEX.png)
