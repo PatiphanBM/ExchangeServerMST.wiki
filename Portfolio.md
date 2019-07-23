@@ -1,1 +1,106 @@
 # Portfolio
+**Portfolio for derivative account**
+
+### Portfolio
+Portfolio/Position for derivative
+
+|Field | Type | Description |
+|:-|:-|:-|
+|ActualAmount     | decimal|Amount(Cost)|
+|ActualVolume     | decimal|Actual Vol |
+|AmountSettle     | decimal| |
+|AvailableVolume  | decimal|Avail Vol|
+|AvgPrice         | decimal|Average(Cost)|
+|AvgPriceSettle   | decimal| |
+|BuyAmount		  | decimal| |
+|BuyAVG           | decimal| |
+|BuyCancleVolume  | decimal| |
+|BuyOrdVolume     | decimal| |
+|BuyVolume        | decimal| |
+|DailySettlementPrice| decimal| |
+|InstrumentSymbol |String|Symbol|
+|InstrumentType   |int|Side (if value 31 is long, 32 is short)|
+|LastSale         |decimal|Mkt Price|
+|LastTradingData  |String| |
+|LongActQty       |decimal| |
+|Multiplier       |decimal|Market Value|
+|Open 1           |decimal| |
+|Open 2           |decimal| |
+|OpenN            |decimal| |
+|PrecentUnrealize |decimal|%Unrealized|
+|Prevsettlementprice|decimal| |
+|ProductGroup     |String| |
+|ProjectOpenPriceday|decimal| |
+|ProjectOpenPriceNight|decimal| |
+|RealCostAmount   |decimal| |
+|Realize          |decimal|Realized|
+|RealizeSettle    |decimal| |
+|RN               |decimal| |
+|SellAmount       |decimal| |
+|SellAvg          |decimal| |
+|SellCancle       |decimal| |
+|SellOrdVolume    |decimal| |
+|ShortActQty      |decimal| |
+|StartAmount      |decimal| |
+|StartPosition    |decimal| |
+|StartPrice       |decimal| |
+|UnmatchVolume    |decimal| |
+|Unrealize        |decimal|Unrealized|
+
+**Reference Image : Portfolio**
+
+![port_tfex](https://imgbb.me/images/2019/07/23/portTFEX.png)
+
+### PortfolioEquity
+Portfolio/Position for equity
+
+|Field | Type | Description |
+|:-|:-|:-|
+|AccountNo|String|    |
+|ActualVolume|decimal|Actual Vol|
+|Amount|decimal|Amount(Cost)|
+|AvaiVolume|decimal|Avail Vol|
+|AvgPrice|decimal|Average(Cost)|
+|PercentUnrealize|decimal|%Unrealized|
+|RN|String|    |
+|SecSymbol|String|Symbol|
+|StartPrice|decimal|Mkt Price|
+|StartVolume|decimal|    |
+|Stock_Type|String|    |
+|Stock_Type_Chart|String|    |
+|TodayRealize|decimal|Realized|
+|TrusteeId|String|    |
+|Unrealize|decimal|Unrealized|
+
+### PortfolioEquityCreditBalance
+Portfolio/Position for equity + credit balance
+
+|Field | Type | Description |
+|:-|:-|:-|
+|AccountNo|String|    |
+|ActualVolume|decimal|Actual Vol|
+|AMOUNT|decimal|Amount(Cost)|
+|AvailVolume|decimal|Avail Vol|
+|AVG_COST|decimal|    |
+|AVGPRICE|decimal|Average(Cost)|
+|dealFlag|String|    |
+|GRADE|String|    |
+|LASTSALE|decimal|    |
+|MKT_VALUE|decimal|    |
+|MR|decimal|    |
+|PercentUnrealize|decimal|%Unrealized|
+|RN|String|    |
+|Secsymbol|String|Symbol|
+|StartClose|decimal|    |
+|STARTPRICE|decimal|Mkt Price|
+|StartVolume|decimal|    |
+|STOCK_TYPE|String|    |
+|stock_type_char|String|    |
+|TODAYMARGIN|decimal|    |
+|TodayRealize|decimal|Realized|
+|TrusteeID|String|    |
+|Unrealize|decimal|Unrealized|
+|updateFlag|String|    |
+
+**Reference Image : PortfolioEquity and PortfolioEquityCreditBalance**
+![port_eq](https://i.ibb.co/gWk6ygG/portEq.png)
