@@ -18,7 +18,7 @@
 ## NewOrderCondition
 
 |Field | Type | Request | Response |
-|:-|:-|:-|
+|:-|:-|:-|:-|
 |ID          |String|Uniq order ID|Uniq order|
 |Account     |String |Account||
 |BreakEven   |double |Break Even||
