@@ -17,29 +17,29 @@
 
 ## NewOrderCondition
 
-|Field | Type | Description |
+|Field | Type | Request | Response |
 |:-|:-|:-|
-|ID          |String|Uniq order ID|
-|Account     |String |Account|
-|BreakEven   |double |Break Even|
-|CostPrice   |decimal|Cost Price|
-|ExecMessage |String ||
-|ExecStatus  |_[StatusCondition][Statuscondition]_|Response Only|
-|ExecTime    |DateTime||
-|ExpirationDate|DateTime|Expiration Date|
-|LastPrice   |decimal||
-|LimitPrice  |decimal|Limit price|
-|OrderType   |_[OrderType][OrderType]_|Order Type|
-|Quantity    |long   |Quantity|
-|RefMagicNumber|decimal||
-|Side        |Side   ||
-|StoplossPrice|decimal|StopLoss price|
-|Symbol      |[Symbol][Symbol] ||
-|TakeprofitPrice|decimal|Takeprofit Price|
-|Time        |DateTime||
-|TrailingStep|double |Trailing Step|
-|TrendLinePrice |decimal|Trendline Price|
-|TrustID     |String ||
+|ID          |String|Uniq order ID|Uniq order|
+|Account     |String |Account||
+|BreakEven   |double |Break Even||
+|CostPrice   |decimal|Cost Price||
+|ExecMessage |String ||Text(Error case)|
+|ExecStatus  |_[StatusCondition][Statuscondition]_|Status|Response Only|
+|ExecTime    |DateTime||Time|
+|ExpirationDate|DateTime|Expiration Date|Expiration date|
+|LastPrice   |decimal|||
+|LimitPrice  |decimal|Limit price|Limit Price|
+|OrderType   |_[OrderType][OrderType]_|Order Type|Type|
+|Quantity    |long   |Quantity|Qty|
+|RefMagicNumber|decimal|||
+|Side        |Side   ||Side|
+|StoplossPrice|decimal|StopLoss price|StopLoss|
+|Symbol      |[Symbol][Symbol] ||Symbol|
+|TakeprofitPrice|decimal|Takeprofit Price|Takeprofit|
+|Time        |DateTime||Time|
+|TrailingStep|double |Trailing Step|TS|
+|TrendLinePrice |decimal|Trendline Price|Trendline|
+|TrustID     |String ||TTF|
 
 **Reference Image : Condition Request**
 
