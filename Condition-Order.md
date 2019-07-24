@@ -34,18 +34,18 @@
 ## ModifyOrderConditional
 |Field | Type | Description |
 |:-|:-|:-|
-|ID|String||
-|Account|String||
-|CostPrice|decimal||
-|ExpirationDate|DateTime||
-|LastPrice|decimal||
-|LimitPrice|decimal||
-|OrderType|_[OrderType][OrderType]_||
-|Quantity|long||
-|StoplostPrice|decimal||
+|ID             |String ||
+|Account        |String ||
+|CostPrice      |decimal||
+|ExpirationDate |DateTime||
+|LastPrice      |decimal||
+|LimitPrice     |decimal||
+|OrderType |_[OrderType][OrderType]_||
+|Quantity       |long   ||
+|StoplostPrice  |decimal||
 |TakeprofitPrice|decimal||
-|TrailingStep|double||
-|TriggerPrice|decimal||
+|TrailingStep   |double ||
+|TriggerPrice   |decimal||
 
 ## CancleOrderConditional
 |Field | Type | Description |
