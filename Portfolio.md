@@ -57,21 +57,21 @@ Portfolio/Position for equity
 
 |Field | Type | Description |
 |:-|:-|:-|
-|AccountNo|String|    |
-|ActualVolume|decimal|Actual Vol|
-|Amount|decimal|Amount(Cost)|
-|AvaiVolume|decimal|Avail Vol|
-|AvgPrice|decimal|Average(Cost)|
+|AccountNo       |String ||
+|ActualVolume    |decimal|Actual Vol|
+|Amount          |decimal|Amount(Cost)|
+|AvaiVolume      |decimal|Avail Vol|
+|AvgPrice        |decimal|Average(Cost)|
 |PercentUnrealize|decimal|%Unrealized|
-|RN|String|    |
-|SecSymbol|String|Symbol|
-|StartPrice|decimal|Mkt Price|
-|StartVolume|decimal|    |
-|Stock_Type|String|    |
-|Stock_Type_Chart|String|    |
-|TodayRealize|decimal|Realized|
-|TrusteeId|String|    |
-|Unrealize|decimal|Unrealized|
+|RN              |String ||
+|SecSymbol       |String|Symbol|
+|StartPrice      |decimal|Mkt Price|
+|StartVolume     |decimal||
+|Stock_Type      |String ||
+|Stock_Type_Chart|String ||
+|TodayRealize    |decimal|Realized|
+|TrusteeId       |String ||
+|Unrealize       |decimal|Unrealized|
 
 ### PortfolioEquityCreditBalance
 Portfolio/Position for equity + credit balance
