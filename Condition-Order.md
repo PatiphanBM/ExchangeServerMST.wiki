@@ -41,6 +41,8 @@
 |TiggerPrice |decimal||
 | TrustID    |String ||
 
+**reference Image**
+![ref](https://i.ibb.co/PQhsfNS/message-Image-1563960589646.jpg)
 
 ## ModifyOrderConditional
 |Field | Type | Description |
