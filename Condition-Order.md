@@ -4,7 +4,7 @@
 [TimeInForce]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#timeinforce
 [Symbol]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#symbol
 
-## NewOrderRequest
+## NewOrderCondition
 
 |Field | Type | Description |
 |:-|:-|:-|
