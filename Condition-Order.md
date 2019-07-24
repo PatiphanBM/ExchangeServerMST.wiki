@@ -24,7 +24,7 @@
 |BreakEven   |double ||
 |CostPrice   |decimal||
 |ExecMessage |String ||
-|ExecStatus  |_[StatusCondition][Statuscondition]_||
+|ExecStatus  |_[StatusCondition][Statuscondition]_|Response Only|
 |ExecTime    |DateTime||
 |ExpirationDate|DateTime||
 |LastPrice   |decimal||
@@ -41,9 +41,13 @@
 |TiggerPrice |decimal||
 | TrustID    |String ||
 
-**Reference Image : New Order Condition**
+**Reference Image : Condition Request**
 
 ![ref](https://i.ibb.co/zxXMWnq/message-Image.png)
+
+**Reference Image : Condition Response**
+
+![res](https://i.ibb.co/KjcZ8kN/Conditional-Resp.jpg)
 
 **Example : NewOrderCondition Request**
 ```json5
