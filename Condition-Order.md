@@ -57,5 +57,9 @@
 ## StatusCondition
 |Enum | Value | Description |
 |:-|:-|:-|
-|  |  ||
-|  |  ||
+|Opened    | 0 ||
+|Activated | 1 ||
+|Done      | 2 ||
+|Rejected  | 3 ||
+|Cancelled | 4 ||
+|Expiried  | 5 ||
