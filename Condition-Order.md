@@ -3,6 +3,7 @@
 [Side]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#side
 [TimeInForce]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#timeinforce
 [Symbol]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#symbol
+[Statuscondition]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#statuscondition
 
 ## NewOrderCondition
 
@@ -13,7 +14,7 @@
 |BreakEven   |double ||
 |CostPrice   |decimal||
 |ExecMessage |String ||
-|ExecStatus  |StatusCondition||
+|ExecStatus  |_[StatusCondition][Statuscondition]_||
 |ExecTime    |DateTime||
 |ExpirationDate|DateTime||
 |LastPrice   |decimal||
