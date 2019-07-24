@@ -39,11 +39,11 @@
 |Time        |DateTime||Time|
 |TrailingStep|double |Trailing Step|TS|
 |TrendLinePrice |decimal|Trendline Price|Trendline|
-|TrustID     |String ||TTF|
+|TrustID     |String |NVDR|TTF|
 
 **Reference Image : Condition Request**
 
-![ref](https://i.ibb.co/zxXMWnq/message-Image.png)
+![ref](https://i.ibb.co/QCvM1TH/nvdr.jpg)
 
 **Reference Image : Condition Response**
 
