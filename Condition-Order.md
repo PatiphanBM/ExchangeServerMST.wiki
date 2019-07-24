@@ -6,6 +6,10 @@
 [Statuscondition]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#statuscondition
 [Symbol]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#symbol
 
+#### Flow : New Order Conditional
+![new-cond](https://i.ibb.co/7Kp37G9/flow-New-Condition-1.jpg)
+
+
 ## NewOrderCondition
 
 |Field | Type | Description |
@@ -31,8 +35,6 @@
 |TrailingStep|double ||
 |TiggerPrice |decimal||
 
-#### Flow : New Order Conditional
-![new_cond](https://i.ibb.co/7Kp37G9/flow-New-Condition-1.jpg)
 
 ## ModifyOrderConditional
 |Field | Type | Description |
