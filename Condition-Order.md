@@ -39,6 +39,7 @@
 |Time        |DateTime||
 |TrailingStep|double ||
 |TiggerPrice |decimal||
+| TrustID    |String ||
 
 
 ## ModifyOrderConditional
