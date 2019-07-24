@@ -42,7 +42,7 @@
 |ExpirationDate|DateTime||
 |LastPrice|decimal||
 |LimitPrice|decimal||
-|OrderType|OrderType||
+|OrderType|_[OrderType][OrderType]_||
 |Quantity|long||
 |StoplostPrice|decimal||
 |TakeprofitPrice|decimal||
