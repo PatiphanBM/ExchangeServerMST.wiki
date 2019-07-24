@@ -405,19 +405,19 @@ Balance info for equity
 
 |Field | Type | Description |
 |:-|:-|:-|
-|AccountNo|String| |
-|AP|decimal| |
-|AP_Trade|decimal| |
-|AR|decimal| |
-|AR_Trade|decimal| |
-|BuyCredit|decimal|Line|
+|AccountNo  |String| |
+|AP|decimal | |
+|AP_Trade   |decimal| |
+|AR         |decimal| |
+|AR_Trade   |decimal| |
+|BuyCredit  |decimal|Line|
 |CashBalance|decimal|Cash|
-|Credit_Type|String| |
+|Credit_Type|String | |
 |CreditLimit|decimal|Credit|
-|RN|String| |
+|RN         |String | |
 |TotalBuy_match|decimal| |
 |TotalBuy_unmatch|decimal| |
-|TraderId|String| |
+|TraderId   |String| |
 
 **Example : PortfolioStatusEquity**
 
@@ -431,54 +431,55 @@ Balance info for equity + credit balance
 
 |Field | Type | Description |
 |:-|:-|:-|
-|Action|String||
-|AP|decimal||
-|AP_T1|decimal||
-|AP_T2|decimal||
-|AR|decimal||
-|AR_T1|decimal||
-|AR_T2|decimal||
-|Asset|decimal||
-|BMV|decimal||
-|BorrowMR|decimal||
+|Action      |String ||
+|AP          |decimal||
+|AP_T1       |decimal||
+|AP_T2       |decimal||
+|AR          |decimal||
+|AR_T1       |decimal||
+|AR_T2       |decimal||
+|Asset       |decimal|Assets|
+|BMV         |decimal|BMV|
+|BorrowMR    |decimal||
 |brk_call_lmv|decimal||
 |brk_call_smv|decimal||
 |brk_sell_lmv|decimal||
 |brk_sell_smv|decimal||
-|BuyCredit|decimal|Line|
-|BuyUnmatch|decimal||
-|Call_Force|decimal||
-|Call_Margin|decimal||
-|CashBalance|decimal|Cash|
-|Collat|decimal||
-|CreditLimit|decimal|Credit|
-|CUST_ID|String||
-|Debt|decimal||
-|DelFlag|String||
-|EE|decimal||
-|EE_1|decimal||
-|EE_50|decimal||
-|EE_60|decimal||
-|EE_70|decimal||
-|EE_MTM|decimal||
-|EE_MTM50|decimal||
-|EE_MTM60|decimal||
-|EE_MTM70|decimal||
-|equity|decimal||
+|BuyCredit   |decimal|Line|
+|BuyMr       |decimal|BUY MR|
+|BuyUnmatch  |decimal||
+|Call_Force  |decimal||
+|Call_Margin |decimal|Call Margin|
+|CashBalance |decimal|Cash Balance, Cash|
+|Collat      |decimal|Collateral|
+|CreditLimit |decimal|Credit Limit, Credit|
+|CUST_ID     |String ||
+|Debt        |decimal|Debt|
+|DelFlag     |String ||
+|EE          |decimal|EE|
+|EE_1        |decimal||
+|EE_50       |decimal||
+|EE_60       |decimal||
+|EE_70       |decimal||
+|EE_MTM      |decimal||
+|EE_MTM50    |decimal||
+|EE_MTM60    |decimal||
+|EE_MTM70    |decimal||
+|equity      |decimal|Equity|
 |Equity_Haircut|decimal||
-|Liability|decimal||
-|LMV|decimal||
-|LMV_Haircut|decimal||
-|MR|decimal||
-|PC|String||
-|PP|decimal||
-|RN|String||
-|SellMr|decimal||
-|SellUnmatch|decimal||
-|SMV|decimal||
-|TraderID|String||
-|UpdateFlag|String||
-|Withdrawal|decimal||
+|Liability   |decimal|Liabilities|
+|LMV         |decimal|LMV|
+|LMV_Haircut |decimal|LMV-Haircut, |
+|MR          |decimal|MR|
+|PC          |String ||
+|PP          |decimal|PP|
+|RN          |String ||
+|SellMr      |decimal|SELL MR|
+|SellUnmatch |decimal||
+|SMV         |decimal|SMV|
+|TraderID    |String ||
+|UpdateFlag  |String ||
+|Withdrawal  |decimal||
 
 **Example : PortfolioStatusEquityCreditBalance**
 
