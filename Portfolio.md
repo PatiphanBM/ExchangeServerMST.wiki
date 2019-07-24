@@ -105,12 +105,15 @@ Portfolio/Position for equity + credit balance
 
 **Reference Image : PortfolioEquity and PortfolioEquityCreditBalance**
 ![port_eq](https://i.ibb.co/gWk6ygG/portEq.png)
+***
+
+#### Flow : Portfolio
 
 ![Sub_real](https://i.ibb.co/5F4g7Fv/flow-subscribe-realtime.jpg)
 
 ![Proc_real](https://i.ibb.co/sjNJRgr/flow-process-realtime-2.jpg)
 
-**How to calculate Unrealized**
+#### How to calculate Unrealized
 
 ``` 
 %Unrealized = ((Mkt Price - Average) x 100) / Average 
