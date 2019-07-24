@@ -130,7 +130,7 @@
 |StoplostPrice  |decimal||
 |TakeprofitPrice|decimal||
 |TrailingStep   |double ||
-|TriggerPrice   |decimal||
+|TrailingPrice   |decimal||
 
 ## CancleOrderConditional
 |Field | Type | Description |
