@@ -38,7 +38,7 @@
 |TakeprofitPrice|decimal||
 |Time        |DateTime||
 |TrailingStep|double ||
-|TiggerPrice |decimal||
+|TrendLinePrice |decimal||
 | TrustID    |String ||
 
 **Reference Image : Condition Request**
