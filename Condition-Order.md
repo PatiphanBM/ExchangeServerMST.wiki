@@ -53,3 +53,9 @@
 |Field | Type | Description |
 |:-|:-|:-|
 |ID|String||
+
+## StatusCondition
+|Enum | Value | Description |
+|:-|:-|:-|
+|  |  ||
+|  |  ||
