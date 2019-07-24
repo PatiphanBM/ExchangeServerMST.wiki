@@ -25,7 +25,7 @@
 |CostPrice   |decimal|Cost Price||
 |ExecMessage |String ||Text(Error case)|
 |ExecStatus  |_[StatusCondition][Statuscondition]_|Status|Response Only|
-|ExecTime    |DateTime||Time|
+|ExecTime    |DateTime|||
 |ExpirationDate|DateTime|Expiration Date|Expiration date|
 |LastPrice   |decimal|||
 |LimitPrice  |decimal|Limit price|Limit Price|
