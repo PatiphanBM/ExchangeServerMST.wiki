@@ -4,6 +4,7 @@
 [TimeInForce]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#timeinforce
 [Symbol]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#symbol
 [Statuscondition]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#statuscondition
+[Symbol]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#symbol
 
 ## NewOrderCondition
 
@@ -24,7 +25,7 @@
 |RefMagicNumber|decimal||
 |side        |Side   ||
 |StoplossPrice|decimal||
-|Symbol      |Symbol ||
+|Symbol      |[Symbol][Symbol] ||
 |TakeprofitPrice|decimal||
 |Time        |DateTime||
 |TrailingStep|double ||
