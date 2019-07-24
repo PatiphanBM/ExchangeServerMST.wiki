@@ -2,6 +2,7 @@
 [OrderType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordertype
 [Side]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#side
 [TimeInForce]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#timeinforce
+[Symbol]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#symbol
 
 ## NewOrderRequest
 
