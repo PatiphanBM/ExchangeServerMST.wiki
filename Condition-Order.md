@@ -32,7 +32,7 @@
 |OrderType   |_[OrderType][OrderType]_||
 |Quantity    |long   ||
 |RefMagicNumber|decimal||
-|side        |Side   ||
+|Side        |Side   ||
 |StoplossPrice|decimal||
 |Symbol      |[Symbol][Symbol] ||
 |TakeprofitPrice|decimal||
