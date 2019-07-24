@@ -20,26 +20,26 @@
 |Field | Type | Description |
 |:-|:-|:-|
 |ID          |String|Uniq order ID|
-|Account     |String ||
-|BreakEven   |double ||
-|CostPrice   |decimal||
+|Account     |String |Account|
+|BreakEven   |double |Break Even|
+|CostPrice   |decimal|Cost Price|
 |ExecMessage |String ||
 |ExecStatus  |_[StatusCondition][Statuscondition]_|Response Only|
 |ExecTime    |DateTime||
-|ExpirationDate|DateTime||
+|ExpirationDate|DateTime|Expiration Date|
 |LastPrice   |decimal||
-|LimitPrice  |decimal||
-|OrderType   |_[OrderType][OrderType]_||
-|Quantity    |long   ||
+|LimitPrice  |decimal|Limit price|
+|OrderType   |_[OrderType][OrderType]_|Order Type|
+|Quantity    |long   |Quantity|
 |RefMagicNumber|decimal||
 |Side        |Side   ||
-|StoplossPrice|decimal||
+|StoplossPrice|decimal|StopLoss price|
 |Symbol      |[Symbol][Symbol] ||
-|TakeprofitPrice|decimal||
+|TakeprofitPrice|decimal|Takeprofit Price|
 |Time        |DateTime||
-|TrailingStep|double ||
-|TrendLinePrice |decimal||
-| TrustID    |String ||
+|TrailingStep|double |Trailing Step|
+|TrendLinePrice |decimal|Trendline Price|
+|TrustID     |String ||
 
 **Reference Image : Condition Request**
 
@@ -130,7 +130,7 @@
 |StoplostPrice  |decimal||
 |TakeprofitPrice|decimal||
 |TrailingStep   |double ||
-|TrailingPrice   |decimal||
+|TrendLinePrice   |decimal||
 
 ## CancleOrderConditional
 |Field | Type | Description |
