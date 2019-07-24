@@ -305,47 +305,47 @@ Balance info for derivative
 
 |Field | Type | Description |
 |:-|:-|:-|
-|CallForce|decimal||
-|CallForceFlag|String||
-|CallMargin|decimal||
+|CallForce    |decimal  |Call Force|
+|CallForceFlag|String|  |
+|CallMargin   |decimal  |Call Margin|
 |CallMarginMethod|String||
-|CashBalance|decimal||
-|Collateral|decimal||
-|CommVat|decimal||
-|Confirmedcomm|decimal||
-|CreditAvai|decimal|Line|
-|CreditLimit|decimal||
-|CurEE|decimal|EE|
-|CurEquity|decimal|Equity|
-|CurFM|decimal||
-|CurIM|decimal||
-|CurMM|decimal||
-|CurMTM|decimal||
-|CurSuperFM|decimal||
-|CurSuperIM|decimal||
-|CurSuperMM|decimal||
-|Custid|String||
-|Deposit|decimal||
-|FC_Collateral|decimal||
-|InitCashBalance|decimal||
-|MTMFlag|decimal||
+|CashBalance  |decimal  |Cash Balance|
+|Collateral   |decimal  |Collateral|
+|CommVat      |decimal  ||
+|Confirmedcomm|decimal  |Comm+Vat|
+|CreditAvai   |decimal  |Credit Availble, Line|
+|CreditLimit  |decimal  |Credit Limit|
+|CurEE        |decimal  |Excess Equity, EE|
+|CurEquity    |decimal  |Equity|
+|CurFM        |decimal  |FM|
+|CurIM        |decimal  |IM|
+|CurMM        |decimal  |MM|
+|CurMTM       |decimal  |MTM|
+|CurSuperFM   |decimal  ||
+|CurSuperIM   |decimal  ||
+|CurSuperMM   |decimal  ||
+|Custid       |String   ||
+|Deposit      |decimal  ||
+|FC_Collateral|decimal  ||
+|InitCashBalance|decimal|Initial Cash Balance|
+|MTMFlag      |decimal  ||
 |MarginCalculation|String||
-|MinimumCash|decimal||
-|MTMFlag|String||
-|NonCashCollateral|decimal||
-|PendingComm|decimal||
-|PreEE|decimal||
-|PreEquity|decimal||
-|PreFM|decimal||
-|PreIM|decimal||
-|PreMM|decimal||
-|PreMTM|decimal||
-|PreSuperFM|decimal||
-|PreSuperIM|decimal||
-|PreSuperMM|decimal||
-|Premium|decimal||
-|ProfitLoss|decimal||
-|Withdrawal|decimal||
+|MinimumCash  |decimal  |Minimum Cash|
+|MTMFlag      |String   ||
+|NonCashCollateral|decimal|Non-Cash|
+|PendingComm  |decimal  ||
+|PreEE        |decimal  ||
+|PreEquity    |decimal  ||
+|PreFM        |decimal  ||
+|PreIM        |decimal  ||
+|PreMM        |decimal  ||
+|PreMTM       |decimal  ||
+|PreSuperFM   |decimal  ||
+|PreSuperIM   |decimal  ||
+|PreSuperMM   |decimal  ||
+|Premium      |decimal  |Premium|
+|ProfitLoss   |decimal  |Profit/Loss|
+|Withdrawal   |decimal  ||
 
 **Example : PortfolioStatus**
 
