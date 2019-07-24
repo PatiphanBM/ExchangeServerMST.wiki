@@ -1,3 +1,8 @@
+[OrderSystemType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordersystemtype
+[OrderType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordertype
+[Side]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#side
+[TimeInForce]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#timeinforce
+
 ## NewOrderRequest
 
 |Field | Type | Description |
