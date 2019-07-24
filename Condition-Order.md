@@ -8,30 +8,26 @@
 
 |Field | Type | Description |
 |:-|:-|:-|
-|ID|String|Uniq order ID|
-|Account|String||
-|ActivationTime|DateTime||
-|BreakEven|decimal||
+|ID          |String|Uniq order ID|
+|Account     |String ||
+|BreakEven   |double ||
+|CostPrice   |decimal||
+|ExecMessage |String ||
+|ExecStatus  |StatusCondition||
+|ExecTime    |DateTime||
 |ExpirationDate|DateTime||
-|IceBerg|long||
-|LimitPrice|decimal||
-|MagicNumber|decimal||
-|OrderIDFreewill|String||
-|OrderSystemType|_[OrderSystemType][OrderSystemType]_||
-|OrderType|_[OrderType][OrderType]_||
-|Quantity|long||
-|SessSubID|String||
-|Side|_[Side][Side]_||
-|StopCondition|String||
+|LastPrice   |decimal||
+|LimitPrice  |decimal||
+|OrderType   |_[OrderType][OrderType]_||
+|Quantity    |long   ||
+|RefMagicNumber|decimal||
+|side        |Side   ||
 |StoplossPrice|decimal||
-|StopPrice|decimal||
-|StopSymbol|String||
-|Symbol|_[Symbol][Symbol]_||
-|TakeProfitPrice|decimal||
-|Time|DateTime||
-|TimeInForce|_[TimeInForce][TimeInForce]_||
-|TrailingStep|decimal||
-|TrustID|String||
+|Symbol      |Symbol ||
+|TakeprofitPrice|decimal||
+|Time        |DateTime||
+|TrailingStep|double ||
+|TiggerPrice |decimal||
 
 ## ModifyOrderConditional
 |Field | Type | Description |
