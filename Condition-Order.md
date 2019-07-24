@@ -77,7 +77,7 @@
 }
 ```
 
-**Example : NewOrderCondition Request**
+**Example : NewOrderCondition Response**
 ```json5
 {  
    "EndMessage":false,
