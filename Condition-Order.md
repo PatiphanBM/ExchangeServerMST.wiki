@@ -31,6 +31,9 @@
 |TrailingStep|double ||
 |TiggerPrice |decimal||
 
+#### Flow : New Order Conditional
+![new_cond](https://i.ibb.co/7Kp37G9/flow-New-Condition-1.jpg)
+
 ## ModifyOrderConditional
 |Field | Type | Description |
 |:-|:-|:-|
