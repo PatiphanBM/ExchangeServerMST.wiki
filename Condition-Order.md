@@ -45,7 +45,7 @@
 
 ![ref](https://i.ibb.co/zxXMWnq/message-Image.png)
 
-**Example : New Order Condition**
+**Example : NewOrderCondition Request**
 ```json5
 {
    "EndMessage":false,
@@ -76,6 +76,41 @@
    "TrustID":null
 }
 ```
+
+**Example : NewOrderCondition Request**
+```json5
+{  
+   "EndMessage":false,
+   "MessageID":"161e188f-c014-46ec-a863-a615ccf50fda",
+   "MessageType":"NewOrderCondition",
+   "Account":"85000371",
+   "BreakEvent":0,
+   "CostPrice":0,
+   "ExecMessage":null,
+   "ExecStatus":0,
+   "ExecTime":"\/Date(1563964871543)\/",
+   "ExpirationDate":"\/Date(0)\/",
+   "ID":"abe5790f-a0fa-478d-bd0c-5b20f1556ed6",
+   "LastPrice":4.86,
+   "LimitPrice":0,
+   "OrderType":0,
+   "Quantity":100,
+   "RefMagicNumber":0,
+   "Side":0,
+   "StoplossPrice":0,
+   "Symbol":{  
+      "Currency":"THB",
+      "Exchange":"EQUITY",
+      "Name":"AAV"
+   },
+   "TakeprofitPrice":0,
+   "Time":"\/Date(1563964863111)\/",
+   "TrailingStep":0,
+   "TrendLinePrice":3.28,
+   "TrustID":null
+}
+```
+
 
 ## ModifyOrderConditional
 |Field | Type | Description |
