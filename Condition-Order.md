@@ -269,6 +269,6 @@
 |Check validate PIN|Invalid PIN|
 ||Can not trading symbol|
 |Check spread quantity|Invalid spread quantity|
-|Check size limit price|Invalid limit price|
+|Check size limit price|Invalid limit price, tick size allow at ...|
 ||allow trade NVDR sell order only.|
 ||not allow trade NVDR.|
