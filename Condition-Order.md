@@ -253,6 +253,7 @@
 ### Check case before send Condition
 |Check Case |Warning Description |
 |:-|:-|
+||Invalid account|
 |Check value > 0|Invalid initial price|
 |Check value > 0|Invalid trendline price|
 |if allow limit price, Check value > 0|Invalid limit price|
@@ -270,3 +271,5 @@
 ||Can not trading symbol|
 |Check spread quantity|Invalid spread quantity|
 |Check size limit price|Invalid limit price|
+||allow trade NVDR sell order only.|
+||not allow trade NVDR.|
