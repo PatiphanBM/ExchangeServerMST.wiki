@@ -249,3 +249,12 @@
 
 #### Flow : NewConditionOrder Interface
 ![con-inf](https://i.ibb.co/b7kFhWX/flow-New-Condition-Order-Interface.jpg)
+
+### Check case before send Condition
+|Check Case |Warning Description |
+|:-|:-|
+|||
+|||
+|||
+|||
+|||
