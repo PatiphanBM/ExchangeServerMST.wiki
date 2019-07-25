@@ -267,7 +267,6 @@
 |trendline price equal last price|Invalid stoploss, can not set equal lastprice|
 |takeprofit price equal last price|Invalid takeprofit, can not set equal lastprice|
 |Check validate PIN|Invalid PIN|
-||Can not trading symbol|
 |Check spread quantity|Invalid spread quantity|
 |Check size limit price|Invalid limit price, tick size allow at ...|
 |account equity and select NVDR , if order side is buy but symbol support NVDR sell only |allow trade NVDR sell order only.|
