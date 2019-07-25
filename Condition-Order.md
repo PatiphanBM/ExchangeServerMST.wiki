@@ -264,7 +264,7 @@
 |takeprofit price < 0|Invalid takeprofit price|
 |quantity <= 0|Invalid quantity|
 |if allow key expire date, Check value is future mor than current day|Invalid expire date|
-||Invalid stoploss, can not set equal lastprice|
+|trendline price equal last price|Invalid stoploss, can not set equal lastprice|
 ||Invalid takeprofit, can not set equal lastprice|
 |Check validate PIN|Invalid PIN|
 ||Can not trading symbol|
