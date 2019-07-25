@@ -251,22 +251,21 @@
 ![con-inf](https://i.ibb.co/mSQdMTp/flow-New-Condition-Order-Interface-2.jpg)
 
 ### Check case before send Condition
-|Check Case |Warning Description |
+|Check Case|Warning Description |
 |:-|:-|
-||Invalid account|
-|Check value > 0|Invalid initial price|
-|Check value > 0|Invalid trendline price|
-|if allow limit price, Check value > 0|Invalid limit price|
-|Check trigger price > 0|Invalid trigger price|
-||Invalid cost price|
-||Invalid stoploss price|
-|if allow Break Even, Check value > 0|Invalid Break Even value|
-|if allow Trailing Step, Check value > 0|Invalid Trailing Step value|
-||Invalid takeprofit price|
-|Check value > 0|Invalid quantity|
+|initial price <= 0|Invalid initial price|
+|trendline pric <= 0|Invalid trendline price|
+|limit price <= 0|Invalid limit price|
+|trigger price <= 0|Invalid trigger price|
+|cost price < 0|Invalid cost price|
+|stoploss price < 0|Invalid stoploss price|
+|Break Even value <= 0|Invalid Break Even value|
+|iTrailing Step value <= 0|Invalid Trailing Step value|
+|takeprofit price < 0|Invalid takeprofit price|
+|quantity <= 0|Invalid quantity|
 |if allow key expire date, Check value is future mor than current day|Invalid expire date|
-||Invalid stoploss|
-||Invalid takeprofit|
+||Invalid stoploss, can not set equal lastprice|
+||Invalid takeprofit, can not set equal lastprice|
 |Check validate PIN|Invalid PIN|
 ||Can not trading symbol|
 |Check spread quantity|Invalid spread quantity|
