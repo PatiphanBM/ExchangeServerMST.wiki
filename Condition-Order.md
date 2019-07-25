@@ -193,6 +193,50 @@
 |:-|:-|:-|
 |ID|String|Uniq order ID|
 
+**Example : CancleOrderConditional Request**
+```json5
+{  
+   "EndMessage":false,
+   "MessageID":"ec1ff0b2-e8ae-406f-be92-00ba1215d233",
+   "MessageType":"CancelOrderCondition",
+   "ID":"20fb6825-40f7-4d45-b331-eab976b4aa32"
+}
+```
+
+**Example : CancleOrderConditional Response**
+```json5
+{
+   "EndMessage":false,
+   "MessageID":"6f250390-3207-4d42-919f-cf85166307bf",
+   "MessageType":"NewOrderCondition",
+   "Account":"85000111",
+   "BreakEvent":0,
+   "CostPrice":0,
+   "ExecMessage":null,
+   "ExecStatus":4,
+   "ExecTime":"\/Date(1564027398174)\/",
+   "ExpirationDate":"\/Date(0)\/",
+   "ID":"20fb6825-40f7-4d45-b331-eab976b4aa32",
+   "LastPrice":4.02,
+   "LimitPrice":0,
+   "OrderType":0,
+   "Quantity":100,
+   "RefMagicNumber":0,
+   "Side":0,
+   "StoplossPrice":0.00,
+   "Symbol":{
+      "Currency":"THB",
+      "Exchange":"EQUITY",
+      "Name":"AAV"
+   },
+   "TakeprofitPrice":0.00,
+   "Time":"\/Date(1564025713773)\/",
+   "TrailingStep":0,
+   "TrendLinePrice":4.02,
+   "TrustID":"2"
+}
+```
+
 ### StatusCondition
 |Enum | Value | Description |
 |:-|:-|:-|
