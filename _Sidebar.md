@@ -39,3 +39,4 @@
 - [CancleOrderConditional](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#cancleorderconditional)
 - [Flow : NewConditionOrder Interface
 ](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#flow--newconditionorder-interface)
+- [Check case before send Condition](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#check-case-before-send-condition)
