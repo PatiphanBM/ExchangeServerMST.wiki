@@ -248,7 +248,7 @@
 |Expiried  | 5 ||
 
 #### Flow : NewConditionOrder Interface
-![con-inf](https://i.ibb.co/9Z4MXnp/flow-New-Condition-Order-Interface-1.jpg)
+![con-inf](https://i.ibb.co/mSQdMTp/flow-New-Condition-Order-Interface-2.jpg)
 
 ### Check case before send Condition
 |Check Case |Warning Description |
