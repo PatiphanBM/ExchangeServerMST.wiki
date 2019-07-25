@@ -253,20 +253,20 @@
 ### Check case before send Condition
 |Check Case |Warning Description |
 |:-|:-|
-||Invalid initial price|
-||Invalid trendline price|
-||Invalid limit price|
-||Invalid trigger price|
-||Invalid cost price|
+|Check value > 0|Invalid initial price|
+|Check value > 0|Invalid trendline price|
+|if allow limit price, Check value > 0|Invalid limit price|
+|Check trigger price > 0|Invalid trigger price|
+|if allow cost price, Check value > 0|Invalid cost price|
 ||Invalid stoploss price|
-||Invalid Break Even value|
-||Invalid Trailing Step value|
+|if allow Break Even, Check value > 0|Invalid Break Even value|
+|if allow Trailing Step, Check value > 0|Invalid Trailing Step value|
 ||Invalid takeprofit price|
 ||Invalid quantity|
 ||Invalid expire date|
 ||Invalid stoploss|
 ||Invalid takeprofit|
-||Invalid PIN|
+|Check validate PIN|Invalid PIN|
 ||Can not trading symbol|
-||Invalid spread quantity|
-||Invalid limit price|
+|Check spread quantity|Invalid spread quantity|
+|Check size limit price|Invalid limit price|
