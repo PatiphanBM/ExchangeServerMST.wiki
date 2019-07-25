@@ -246,3 +246,6 @@
 |Rejected  | 3 ||
 |Cancelled | 4 ||
 |Expiried  | 5 ||
+
+#### Flow : NewConditionOrder Interface
+![con-inf](https://i.ibb.co/pRzqDKk/flow-New-Condition-Order-Interface.jpg)
