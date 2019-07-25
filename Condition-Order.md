@@ -257,13 +257,13 @@
 |Check value > 0|Invalid trendline price|
 |if allow limit price, Check value > 0|Invalid limit price|
 |Check trigger price > 0|Invalid trigger price|
-|if allow cost price, Check value > 0|Invalid cost price|
+||Invalid cost price|
 ||Invalid stoploss price|
 |if allow Break Even, Check value > 0|Invalid Break Even value|
 |if allow Trailing Step, Check value > 0|Invalid Trailing Step value|
 ||Invalid takeprofit price|
-||Invalid quantity|
-||Invalid expire date|
+|Check value > 0|Invalid quantity|
+|if allow key expire date, Check value is future mor than current day|Invalid expire date|
 ||Invalid stoploss|
 ||Invalid takeprofit|
 |Check validate PIN|Invalid PIN|
