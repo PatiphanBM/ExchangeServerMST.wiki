@@ -119,7 +119,7 @@
 ## ModifyOrderConditional
 |Field | Type | Description |
 |:-|:-|:-|
-|ID             |String ||
+|ID             |String |Uniq order ID|
 |Account        |String ||
 |CostPrice      |decimal||
 |ExpirationDate |DateTime||
@@ -191,7 +191,7 @@
 ## CancleOrderConditional
 |Field | Type | Description |
 |:-|:-|:-|
-|ID|String||
+|ID|String|Uniq order ID|
 
 ### StatusCondition
 |Enum | Value | Description |
