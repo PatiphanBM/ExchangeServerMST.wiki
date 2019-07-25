@@ -24,7 +24,7 @@
 |BreakEven   |double |Break Even||
 |CostPrice   |decimal|Cost Price||
 |ExecMessage |String ||Text(Error case)|
-|ExecStatus  |_[StatusCondition][Statuscondition]_||Status(Response Only)|
+|ExecStatus  |_[StatusCondition][Statuscondition]_||Status|
 |ExecTime    |DateTime|||
 |ExpirationDate|DateTime|Expiration Date|Expiration date|
 |LastPrice   |decimal|||
