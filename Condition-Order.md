@@ -253,7 +253,16 @@
 ### Check case before send Condition
 |Check Case |Warning Description |
 |:-|:-|
-|||
+||Invalid initial price|
+||Invalid trendline price|
+||Invalid limit price|
+||Invalid trigger price|
+||Invalid cost price|
+||Invalid stoploss price|
+||Invalid Break Even value|
+||Invalid Trailing Step value|
+||Invalid takeprofit price|
+||Invalid quantity|
 |||
 |||
 |||
