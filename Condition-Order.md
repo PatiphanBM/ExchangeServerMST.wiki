@@ -47,7 +47,7 @@
 
 **Reference Image : Condition Response**
 
-![res](https://i.ibb.co/KjcZ8kN/Conditional-Resp.jpg)
+![res](https://i.ibb.co/y8qHxs2/con-res.png)
 
 **Example : NewOrderCondition Request**
 ```json5
