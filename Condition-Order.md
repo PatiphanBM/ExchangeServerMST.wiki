@@ -132,6 +132,29 @@
 |TrailingStep   |double ||
 |TrendLinePrice   |decimal||
 
+**Example : ModifyOrderConditional Request**
+```json5
+{
+   "EndMessage":false,
+   "MessageID":"ca2b16b4-d031-4cbe-89ed-ac0258995978",
+   "MessageType":"ModifyOrderCondition",
+   "Account":"85000111",
+   "BreakEvent":0,
+   "CostPrice":0,
+   "ExpirationDate":"\/Date(0)\/",
+   "ID":"20fb6825-40f7-4d45-b331-eab976b4aa32",
+   "LastPrice":4.02,
+   "OrderType":0,
+   "Quantity":100,
+   "StoplossPrice":0.00,
+   "TakeprofitPrice":0.00,
+   "TrailingStep":0,
+   "TrendLinePrice":4.02,
+   "TriggerPrice":0,
+   "TrustID":""
+}
+```
+
 ## CancleOrderConditional
 |Field | Type | Description |
 |:-|:-|:-|
