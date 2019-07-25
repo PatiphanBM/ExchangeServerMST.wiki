@@ -263,7 +263,10 @@
 ||Invalid Trailing Step value|
 ||Invalid takeprofit price|
 ||Invalid quantity|
-|||
-|||
-|||
-|||
+||Invalid expire date|
+||Invalid stoploss|
+||Invalid takeprofit|
+||Invalid PIN|
+||Can not trading symbol|
+||Invalid spread quantity|
+||Invalid limit price|
