@@ -266,7 +266,8 @@
 |if allow key expire date, Check value is future mor than current day|Invalid expire date|
 |trendline price equal last price|Invalid stoploss, can not set equal lastprice|
 |takeprofit price equal last price|Invalid takeprofit, can not set equal lastprice|
-|Check validate PIN|Invalid PIN|
+|PIN invalid|Invalid PIN|
+|symbol invalid|Can not trading symbol|
 |Check spread quantity|Invalid spread quantity|
 |Check size limit price|Invalid limit price, tick size allow at ...|
 |account equity and select NVDR , if order side is buy but symbol support NVDR sell only |allow trade NVDR sell order only.|
