@@ -272,3 +272,6 @@
 |Check size limit price|Invalid limit price, tick size allow at ...|
 |account equity and select NVDR , if order side is buy but symbol support NVDR sell only |allow trade NVDR sell order only.|
 |account equity and select NVDR but symbol not support trade NVDR|not allow trade NVDR.|
+
+#### Flow : Send Conditional Order
+![send-cond](https://i.ibb.co/rMW7cbN/flow-send-Condition-Order.jpg)
