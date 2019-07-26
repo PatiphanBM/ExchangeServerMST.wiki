@@ -27,7 +27,7 @@
 |ExecStatus  |_[StatusCondition][Statuscondition]_||Status|
 |ExecTime    |DateTime|||
 |ExpirationDate|DateTime|Expiration Date|Expiration date|
-|LastPrice   |decimal|||
+|[LastPrice](https://www.missionsoftwarethailand.com/exchangews_test/serviceapi.aspx?cmd=GET_LAST_PRICE&param=PTT)   |decimal|||
 |LimitPrice  |decimal|Limit price|Limit Price|
 |OrderType   |_[OrderType][OrderType]_|Order Type|Type|
 |Quantity    |long   |Quantity|Qty|
@@ -276,3 +276,7 @@
 #### Flow : Send Conditional Order
 ![send-cond](https://i.ibb.co/bLFdnfp/flow-send-Condition-Order-2.jpg)
 
+**Examplel Get Last Price Symbol**
+URL Request : https://www.missionsoftwarethailand.com/exchangews_test/serviceapi.aspx?cmd=GET_LAST_PRICE&param=**XX**
+
+**XX** = Symbol
