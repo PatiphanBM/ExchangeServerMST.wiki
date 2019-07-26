@@ -276,7 +276,7 @@
 #### Flow : Send Conditional Order
 ![send-cond](https://i.ibb.co/bLFdnfp/flow-send-Condition-Order-2.jpg)
 
-**Examplel Get Last Price Symbol**
+**Examplel : Get Last Price Symbol**
 
 URL Request : https://www.missionsoftwarethailand.com/exchangews_test/serviceapi.aspx?cmd=GET_LAST_PRICE&param= **XX**
 
