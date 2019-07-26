@@ -274,5 +274,5 @@
 |account equity and select NVDR but symbol not support trade NVDR|not allow trade NVDR.|
 
 #### Flow : Send Conditional Order
-![send-cond](https://i.ibb.co/v3v6TcD/flow-send-Condition-Order-1.jpg)
+![send-cond](https://i.ibb.co/v3v6TcD/flow-send-Condition-Order-2.jpg)
 
