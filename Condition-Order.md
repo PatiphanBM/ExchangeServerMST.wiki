@@ -278,6 +278,6 @@
 
 **Examplel : Get Last Price Symbol**
 
-URL Request : https://www.missionsoftwarethailand.com/exchangews_test/serviceapi.aspx?cmd=GET_LAST_PRICE&param=**XX**
+URL Request : https://www.missionsoftwarethailand.com/exchangews_test/serviceapi.aspx?cmd=GET_LAST_PRICE&param= **XX**
 
 **XX** = Symbol
