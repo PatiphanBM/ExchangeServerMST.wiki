@@ -150,9 +150,8 @@ MessageType : "PortfolioRequest"
 |CreditType       |[CreditType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#credittype)||
 
 #### Response message
-MessageType : "PortfolioStatusResponse"
-
-*return single field only (PortfolioStatus or PortfolioStatusEquity or PortfolioStatusEquityCreditBalance) follow by request info
+MessageType : "PortfolioStatusResponse"<br />
+- return single field only (PortfolioStatus or PortfolioStatusEquity or PortfolioStatusEquityCreditBalance) follow by request info
 
 |Field | Type | Description |
 |:-|:-|:-|
