@@ -151,6 +151,7 @@ MessageType : "PortfolioRequest"
 
 #### Response message
 MessageType : "PortfolioStatusResponse"
+
 *return single field only (PortfolioStatus or PortfolioStatusEquity or PortfolioStatusEquityCreditBalance) follow by request info
 
 |Field | Type | Description |
