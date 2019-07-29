@@ -1,3 +1,10 @@
+### Requirement
+1. Display portfilio and balance info follow by account selected.
+2. if available volume > 0, Show close position button.
+  ![close button](http://www.missionsoftwarethailand.com/files/closebtn.png)
+3. update portfilio and balance info realtime.
+4. update unrealize and %unrealize realtime
+
 Portfolio for derivative account
 
 ### Portfolio
@@ -46,7 +53,7 @@ Portfolio/Position for derivative
 |UnmatchVolume    |decimal| |
 |Unrealize        |decimal|Unrealized|
 
-Get from [PortfolioStatus](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatus)
+- Balance info get from [PortfolioStatus](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatus)
 
 **Reference Image : Portfolio**
 
@@ -72,6 +79,9 @@ Portfolio/Position for equity
 |TodayRealize    |decimal|Realized|
 |TrusteeId       |String ||
 |Unrealize       |decimal|Unrealized|
+
+- Balance info get from [PortfolioStatusEquity](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatusequity)
+
 
 ### PortfolioEquityCreditBalance
 Portfolio/Position for equity + credit balance
@@ -103,6 +113,8 @@ Portfolio/Position for equity + credit balance
 |Unrealize|decimal|Unrealized|
 |updateFlag|String|    |
 
+- Balance info get from [PortfolioStatusEquityCreditBalance](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfoliostatusequitycreditbalance)
+
 **Reference Image : PortfolioEquity and PortfolioEquityCreditBalance**
 ![port_eq](https://i.ibb.co/gWk6ygG/portEq.png)
 ***
@@ -123,3 +135,6 @@ Unrealized case Derivative : Unrealized = (Mkt Price - Average) * Actual Vol * M
 Market Value case Equity : Market Value = Market Price * Actual Vol
 Market Value case Derivative : Market Value = Market Price * Actual Vol * Multiplier 
 ```
+
+#### How to receive Portfolio and balanceinfo realtime
+exchange server will sending message response to update automatically
