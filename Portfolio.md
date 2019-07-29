@@ -138,3 +138,24 @@ Market Value case Derivative : Market Value = Market Price * Actual Vol * Multip
 
 #### How to receive Portfolio and balanceinfo realtime
 exchange server will sending message response to update automatically
+
+#### Request for refresh / update 
+MessageType : "PortfolioRequest"
+
+|Field | Type | Description |
+|:-|:-|:-|
+|AccountID |String ||
+|Page|decimal|Set to 0 = get all|
+|AccountType    |[AccountType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#accounttype)||
+|CreditType       |[CreditType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#credittype)||
+
+#### Response message
+MessageType : "PortfolioStatusResponse"
+
+|Field | Type | Description |
+|:-|:-|:-|
+|AccountID |String ||
+|PortfolioStatus|[PortfolioStatus](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#PortfolioStatus)||
+|PortfolioStatusEquity|[PortfolioStatusEquity](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#PortfolioStatusEquity)||
+|PortfolioStatusEquityCreditBalance|[PortfolioStatusEquityCreditBalance](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#PortfolioStatusEquityCreditBalance)||
+
