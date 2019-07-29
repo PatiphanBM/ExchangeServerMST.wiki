@@ -145,7 +145,7 @@ MessageType : "PortfolioRequest"
 |Field | Type | Description |
 |:-|:-|:-|
 |AccountID |String ||
-|Page|decimal|Set to 0 = get all|
+|Page|int|Set to 0 = get all|
 |AccountType    |[AccountType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#accounttype)||
 |CreditType       |[CreditType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#credittype)||
 
