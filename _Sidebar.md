@@ -42,3 +42,5 @@
 - [Check case before send Condition](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#check-case-before-send-condition)
 - [Flow : Send Conditional Order](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#flow--send-conditional-order)
 # [New Order](https://github.com/PatiphanBM/ExchangeServerMST/wiki/New-Order)
+# [Alert](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Alert)
+# [News](https://github.com/PatiphanBM/ExchangeServerMST/wiki/News)
