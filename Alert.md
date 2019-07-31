@@ -127,8 +127,10 @@ Message signal realtime from DataServer
 ![alert line setting](https://www.missionsoftwarethailand.com/files/alert_0004.jpg)
 1. Popup new page direct to https://notify-bot.line.me/th/
 2. test send message with token line(use rest api), URL : https://notify-api.line.me/api/notify
-Example from c# code
-`
+
+**Example send line message by c# code**
+
+```c#
 string msg = "System alert by https://www.missionsoftwarethailand.com \n" + "Test sending message.";
 var request = (System.Net.HttpWebRequest) System.Net.WebRequest.Create("https://notify-api.line.me/api/notify");
 var postData = string.Format("message={0}", "\n" + msg);
@@ -145,10 +147,10 @@ using(var stream = request.GetRequestStream()) {
 try {
     var response = (System.Net.HttpWebResponse) request.GetResponse();
     var responseString = new System.IO.StreamReader(response.GetResponseStream()).ReadToEnd();
-
-    //CMessageBox.Show(responseString);
     CMessageBox.Show("Send complete");
 } catch (Exception) {
     CMessageBox.Show("Invalid Line Token");
 }
-`
+
+
+```
