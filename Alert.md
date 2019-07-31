@@ -17,7 +17,7 @@
  Message for send trade script to running on DataServer site, So 1 message support 1 trade script. 
  * From design have script to Buy and script Sell, necessary to send "AlertSubscribeRequest" 2 message.
 
-![flow](https://www.missionsoftwarethailand.com/files/AlertSubscribeRequest_flow1.jpg)
+![flow](https://www.missionsoftwarethailand.com/files/AlertSubscribeRequest_flow2.jpg)
 
 |  Field | Type |Description|
 |:-|:-|:-|
