@@ -1,4 +1,4 @@
-## Alert Page
+## Alert Page (********** Part request to "DataServer" *****************)
 
 ![design alert](https://www.missionsoftwarethailand.com/files/alert_0001.jpg)
 
@@ -16,15 +16,100 @@
 ### AlertSubscribeRequest Message
  Message for send trade script to running on DataServer site, So 1 message support 1 trade script. 
  * From design have script to Buy and script Sell, necessary to send "AlertSubscribeRequest" 2 message.
+
 ![flow](https://www.missionsoftwarethailand.com/files/AlertSubscribeRequest_flow.jpg)
 
 |  Field | Type |Description|
 |:-|:-|:-|
-|  Id | String  | -|
-|  Id | String  | -|
-|  Id | String  | -|
-|  MessageID | String | An unique identifier the client can generate to track the current request call |
-|  MessageType |String | Identify type of message |
+|  AlertName | String  |  |
+|  Id | String  | unique id (*require)|
+|  Name | String  | text send back with "AlertSubscribeResponse_Flow", Use to identify signal |
+|  Script | String  | code trade script |
+| Symbol| SymbolItem |  |
+| Periodicity| int |  |
+| Interval| int |  |
+| BarsCount| int |  |
+| CalculationType| int | default to 0 (0 = run script by tick, 1 = run by barclose)  |
+| MsgType |String | Identify type of message |
 
-### Example
+**Example Send Buy Script**
+```json5
+{
+   "Id":"XMXHPI59PWEHY8SYP5CNS8M463WKERRD",
+   "AlertName":"alert1",
+   "Name":"Buy",
+   "Script":"CLOSE > SMA(CLOSE, 14)",
+   "Symbol":{
+      "DataFeed":"MST",
+      "Exchange":"MST",
+      "Symbol":"PTT",
+      "Company":"PTT PUBLIC COMPANY LIMITED",
+      "Type":1
+   },
+   "Periodicity":1,
+   "Interval":5,
+   "BarsCount":100,
+   "CalculationType":0,
+   "MsgType":"AlertSubscribeRequest"
+}
+```
 
+### AlertUnsubscribeRequest Message
+Message for unregister alert. 
+
+![flow](https://www.missionsoftwarethailand.com/files/AlertUnsubscribeRequest_flow.jpg)
+
+|  Field | Type |Description|
+|:-|:-|:-|
+|  Id | String  | id from "AlertSubscribeRequest" |
+| Symbol| SymbolItem |  |
+| MsgType |String | Identify type of message |
+
+**Example**
+```json5
+{
+   "Id":"XMXHPI59PWEHY8SYP5CNS8M463WKERRD",
+   "Symbol":{
+      "DataFeed":"MST",
+      "Exchange":"MST",
+      "Symbol":"PTT",
+      "Company":"PTT PUBLIC COMPANY LIMITED",
+      "Type":1
+   },
+   "MsgType":"AlertUnsubscribeRequest"
+}
+```
+### AlertSubscribeResponse Message
+Message signal realtime from DataServer
+
+![flow](https://www.missionsoftwarethailand.com/files/AlertSubscribeResponse_Flow.jpg)
+
+|  Field | Type |Description|
+|:-|:-|:-|
+|  AlertName | String  | AlertName from "AlertSubscribeRequest" |
+|  Id | String  | id from "AlertSubscribeRequest" |
+|  Error | String  | if error ,this field is not null |
+| Symbol| SymbolItem |  |
+| MsgType |String | Identify type of message |
+
+**Example**
+```json5
+{
+   "AlertName":"alert3",
+   "Id":"ICLGP978UNQK3H6KNJ5DQ51TI92KL4R8",
+   "Error":null,
+   "Alert":{
+      "Name":"Buy",
+      "Symbol":{
+         "DataFeed":"Simulation DataFeed",
+         "Exchange":"Simulation",
+         "Symbol":"AAPL",
+         "Company":null,
+         "Type":1         
+      },
+      "Timestamp":1564588413767,
+      "Price":120.50
+   },
+   "MsgType":"AlertSubscribeResponse"
+}
+```
