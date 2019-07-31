@@ -93,6 +93,7 @@ Message signal realtime from DataServer
 | MsgType |String | Identify type of message |
 
 **Class Alert**
+
 |  Field | Type |Description|
 |:-|:-|:-|
 |  Name| String  | "Name" from "AlertSubscribeRequest" |
