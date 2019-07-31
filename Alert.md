@@ -7,7 +7,7 @@
 2. Click "Stop Alert" sending "AlertUnsubscribeRequest" message to DataServer for unregister alert.
 3. Receive alert signal from "AlertSubscribeResponse" and display message to alert log + popup notify.
 
-![example](https://www.missionsoftwarethailand.com/files/alert_0002.jpg)
+![example](https://www.missionsoftwarethailand.com/files/alert_0003.jpg)
 
 4. if checked "Enable alert line", sending message to line.
 5. "Line Setting" available to use same design.
@@ -17,13 +17,13 @@
  Message for send trade script to running on DataServer site, So 1 message support 1 trade script. 
  * From design have script to Buy and script Sell, necessary to send "AlertSubscribeRequest" 2 message.
 
-![flow](https://www.missionsoftwarethailand.com/files/AlertSubscribeRequest_flow.jpg)
+![flow](https://www.missionsoftwarethailand.com/files/AlertSubscribeRequest_flow1.jpg)
 
 |  Field | Type |Description|
 |:-|:-|:-|
 |  AlertName | String  |  |
 |  Id | String  | unique id (*require)|
-|  Name | String  | text send back with "AlertSubscribeResponse_Flow", Use to identify signal |
+|  Name | String  | text send back with "AlertSubscribeResponse_Flow", Use to identify signal (Example : set to "Buy" for buy script and set to "Sell" for sell script) |
 |  Script | String  | code trade script |
 | Symbol| SymbolItem |  |
 | Periodicity| int |  |
@@ -89,8 +89,16 @@ Message signal realtime from DataServer
 |  AlertName | String  | AlertName from "AlertSubscribeRequest" |
 |  Id | String  | id from "AlertSubscribeRequest" |
 |  Error | String  | if error ,this field is not null |
-| Symbol| SymbolItem |  |
+| Alert| Alert| object alert info |
 | MsgType |String | Identify type of message |
+
+**Class Alert**
+|  Field | Type |Description|
+|:-|:-|:-|
+|  Name| String  | "Name" from "AlertSubscribeRequest" |
+| Symbol| SymbolItem |  |
+| Timestamp| int| time signal occur (unixtimestamp) |
+| Price| double| last price at signal |
 
 **Example**
 ```json5
