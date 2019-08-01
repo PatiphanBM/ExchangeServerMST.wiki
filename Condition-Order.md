@@ -13,7 +13,7 @@
 
 <ins>**Response**
 
-![Res-cond](https://missionsoftwarethailand.com/files/flow_condition _response.jpg)
+![Res-cond](https://missionsoftwarethailand.com/files/flow_condition_response.jpg)
 
 ## NewOrderCondition
 
