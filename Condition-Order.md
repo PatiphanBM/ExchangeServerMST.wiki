@@ -274,7 +274,7 @@
 |account equity and select NVDR but symbol not support trade NVDR|not allow trade NVDR.|
 
 #### Flow : Send Conditional Order
-![send-cond](https://missionsoftwarethailand.com/files/flow_sendconditionorder.jpg)
+![send-cond](https://missionsoftwarethailand.com/files/flow_sendconditionorder2.jpg)
 
 **Examplel : Get Last Price Symbol**
 
