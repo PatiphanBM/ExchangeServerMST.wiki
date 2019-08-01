@@ -38,3 +38,14 @@
 |TrailingStep   |decimal ||
 |TrustID        |String  ||
 
+### Check case before send New Order
+|Check Case|Derivative|Equity|Warning Description |
+|:-|:-:|:-:|:-|
+|if limit enable, And limit price <= 0 |✓|✓| Invalid limit price |
+|quantity <= 0         ||| Invalid quantity |
+|Not found symbol in list |✓|✓| Invalid symbol |
+|Account is Derivative and quantity > 500   |✓|| Volume can not over 500. |
+|Account is Equity and quantity > 10,000,000  ||✓| Volume can not over 10,000,000 .|
+|Account is Equity and quantity > boardlot <br/> and quantity mod boardlot > 0 ||✓| Invalid spread quantity |
+|if limit enable <br/> and limit price > 500,000,000 ||✓| Value can not over 500,000,000 |
+|Not stop condition <br/> and OrderType = "Stop" or "StopLimit" ||| Invalid Stop Condition|
