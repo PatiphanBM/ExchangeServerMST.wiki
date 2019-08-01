@@ -9,7 +9,7 @@
 #### Flow : Conditional Diagram
 <ins>**Request**
 
-![new-cond](https://i.ibb.co/7Kp37G9/flow-New-Condition-1.jpg)
+![new-cond](https://missionsoftwarethailand.com/files/flow_inf_newconditionorder.jpg)
 
 <ins>**Response**
 
