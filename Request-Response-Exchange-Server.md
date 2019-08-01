@@ -128,4 +128,4 @@ Message request "DealsRequest"
 }
 ```
 ### Response message "DealsResponse"
-Message [DealsResponse](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server/_edit#dealsresponse)
+Message [DealsResponse](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server#dealsresponse)
