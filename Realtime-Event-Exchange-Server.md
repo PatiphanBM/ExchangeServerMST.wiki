@@ -22,10 +22,57 @@ event warning message from exchang server, warning Popup message dialog with OK 
 event return result request success or not, for response result ModifyOrderRequset and warning message normally
 ### PortfolioResponse
 event update PortfolioResponse, update all list (auto send from exchange server and resend again if client request)
+
+|  Field | Type |Description|
+|:-|:-|:-|
+| AccountID|String||
+|Portfolio|List[[Portfolio](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#portfolio)]||
+
+```JSON5
+{
+   "EndMessage":false,
+   "MessageID":"164cbed8-5993-42df-aeb1-a7ce2a80ff51",
+   "MessageType":"PortfolioResponse",
+   "AccountID":"85000420",
+   "Portfolio":[]
+}
+```
 ### PortfolioEquityResponse
 event update PortfolioEquityResponse, update all (auto send from exchange server and resend again if client request)
+
+|  Field | Type |Description|
+|:-|:-|:-|
+| AccountID|String||
+|Portfolio|List[[PortfolioEquity](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#PortfolioEquity)]||
+
+```JSON5
+{
+   "EndMessage":false,
+   "MessageID":"41a45a6a-64ff-4a84-b065-bb408d1c97ba",
+   "MessageType":"PortfolioEquityResponse",
+   "AccountID":"85000421",
+   "Portfolio":[]
+}
+```
+
 ### PortfolioEquityCreditBalanceResponse
 event update PortfolioEquityCreditBalanceResponse, update all (auto send from exchange server and resend again if client request)
+
+|  Field | Type |Description|
+|:-|:-|:-|
+| AccountID|String||
+|Portfolio|List[[PortfolioEquityCreditBalance](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#PortfolioEquityCreditBalance)]||
+
+```JSON5
+{
+   "EndMessage":false,
+   "MessageID":"164cbed8-5993-42df-aeb1-a7ce2a80ff51",
+   "MessageType":"PortfolioEquityCreditBalanceResponse",
+   "AccountID":"85000420",
+   "Portfolio":[]
+}
+```
+
 ### PortfolioStatusResponse
 event update balance info (auto send from exchange server and resend again if client request)
 ### DealsResponse
@@ -59,7 +106,7 @@ response from request to change password login
 ### EditUserPinResponse
 response from request to change PIN Trade
 ### OrderUpdate
-event update NewOrderRequest, So update value below
+event update order, Message data is [NewOrderRequest](https://github.com/PatiphanBM/ExchangeServerMST/wiki/New-Order#neworderrequest-1), So update value below
 * Quantity
 * OrderType
 * LimitPrice
