@@ -27,7 +27,7 @@
 Map Dropdown OrderType to enum 
 [OrderType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#OrderType)
 
-| Dropdown type |Enum| Description |
+| Dropdown order type |Enum| Description |
 |:-|:-|:-|
 |MP|Market||
 |Stop MKT|Stop||
@@ -73,7 +73,7 @@ Map Dropdown Validity to enum
 |Quantity       |long    ||
 |SessSubID      |String  |Text from session dropdown|
 |Side           |_[Side][Side]_||
-|StopCondition  |String  ||
+|StopCondition  |String  |Text from condition dropdown||
 |StoplossPrice  |decimal ||
 |StopPrice      |decimal ||
 |StopSymbol     |String  ||
@@ -84,4 +84,20 @@ Map Dropdown Validity to enum
 |TrailingStep   |decimal ||
 |TrustID        |String  |if checked NVDR, Set value to "2"|
 
+* if enable Stop Condition change OrderType like table below and set set fields NewOrderRequest below
+
+| OrderType |new OrderType| Description |
+|:-|:-|:-|
+|Limit|StopLimit||
+|MKT|Stop||
+
+StopCondition Dialog
+![StopCondition](https://missionsoftwarethailand.com/files/neworder_1.jpg)
+
+StopCondition ->  Text from condition dropdown StopCondition dialog
+StopSymbol -> Symbol from StopCondition dialog
+StopPrice -> Price from StopCondition dialog
+
+* Session dropdown items list
+![Session ](https://missionsoftwarethailand.com/files/neworder_2.jpg)
 
