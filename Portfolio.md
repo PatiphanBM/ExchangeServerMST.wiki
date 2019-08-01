@@ -123,7 +123,7 @@ Portfolio/Position for equity + credit balance
 
 ![Sub_real](https://i.ibb.co/5F4g7Fv/flow-subscribe-realtime.jpg)
 
-![Proc_real](https://i.ibb.co/sjNJRgr/flow-process-realtime-2.jpg)
+![Proc_real](https://missionsoftwarethailand.com/files/flow_process_realtime.jpg)
 
 #### How to calculate Unrealized
 
