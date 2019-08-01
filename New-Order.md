@@ -50,3 +50,39 @@
 |if limit enable <br/> and limit price > 500,000,000 ||✓| Value can not over 500,000,000 |
 |Not stop condition <br/> and OrderType = "Stop" or "StopLimit" ||| Invalid Stop Condition|
 |Order type is ATO and  ||| Cannot send order this type,because not in ATO state.|
+
+Map Dropdown OrderType to enum 
+[OrderType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#OrderType)
+
+| Dropdown type |Enum| Description |
+|:-|:-|:-|
+|MP|Market||
+|Stop MKT|Stop||
+|LIMIT|Limit||
+|Stop LIMIT|StopLimit||
+|MKT|MKT||
+|MTL|MTL||
+|ATO|ATO||
+|ATC|ATC||
+
+Map Dropdown Validity to enum
+[TimeInForce](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#timeinforce)
+
+| Validity | Enum TimeInForce | Description |
+|:-|:-|:-|
+|DAY|DAY||
+|EXP|GTC||
+|DATE|GTD||
+|FOK|FOK||
+|AUC|AON ||
+|IOC|IOC||
+|AUT|AUT||
+|TIME|TIME||
+|SESS|SESS||
+|MP|MP||
+|ATO|ATO||
+|ATC|ATC||
+||NONE|validity is ''(blank)|
+
+
+
