@@ -38,8 +38,10 @@
 
 ### Check case before send New Order
 |Check Case|Derivative|Equity|Warning Description |
-|:-|:-||:-|:-|
-|initial price <= 0    ||| Invalid initial price |
+|:-|:-:|:-:|:-|
+|   |✓|✓| Invalid limit price |
+|quantity <= 0         ||| Invalid quantity |
+|Not found symbol in list ||| Invalid symbol |
 |trendline pric <= 0   ||| Invalid trendline price |
 |limit price <= 0      ||| Invalid limit price |
 |trigger price <= 0    ||| Invalid trigger price |
@@ -48,7 +50,6 @@
 |Break Even value <= 0 ||| Invalid Break Even value |
 |iTrailing Step value <= 0 ||| Invalid Trailing Step value |
 |takeprofit price < 0  ||| Invalid takeprofit price |
-|quantity <= 0         ||| Invalid quantity |
 |if allow key expire date, Check value is future mor than current day ||| Invalid expire date |
 |trendline price equal last price  ||| Invalid stoploss, can not set equal lastprice |
 |takeprofit price equal last price ||| Invalid takeprofit, can not set equal lastprice |
