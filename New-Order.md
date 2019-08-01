@@ -21,7 +21,7 @@
 |IceBerg        |long    ||
 |LimitPrice     |decimal ||
 |MagicNumber    |decimal ||
-|OrderIDFreewill|String  ||
+|OrderIDFreewill|String  |OrderNo from exchange|
 |OrderSystemType|_[OrderSystemType][OrderSystemType]_||
 |OrderType      |_[OrderType][OrderType]_||
 |Quantity       |long    ||
