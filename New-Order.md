@@ -91,13 +91,17 @@ Map Dropdown Validity to enum
 |Limit|StopLimit||
 |MKT|Stop||
 
-StopCondition Dialog
+**StopCondition Dialog**
+
 ![StopCondition](https://missionsoftwarethailand.com/files/neworder_1.jpg)
 
 StopCondition ->  Text from condition dropdown StopCondition dialog
+
 StopSymbol -> Symbol from StopCondition dialog
+
 StopPrice -> Price from StopCondition dialog
 
-* Session dropdown items list
+* **Session dropdown items list**
+
 ![Session ](https://missionsoftwarethailand.com/files/neworder_2.jpg)
 
