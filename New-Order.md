@@ -27,7 +27,7 @@
 Map Dropdown OrderType to enum 
 [OrderType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#OrderType)
 
-| Dropdown order type |Enum| Description |
+| Dropdown order type |Enum OrderType| Description |
 |:-|:-|:-|
 |MP|Market||
 |Stop MKT|Stop||
