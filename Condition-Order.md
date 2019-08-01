@@ -9,7 +9,7 @@
 #### Flow : Conditional Diagram
 <ins>**Request**
 
-![new-cond](https://missionsoftwarethailand.com/files/flow_inf_newconditionorder.jpg)
+![new-cond]()
 
 <ins>**Response**
 
@@ -248,7 +248,7 @@
 |Expiried  | 5 ||
 
 #### Flow : NewConditionOrder Interface
-![con-inf](https://i.ibb.co/mSQdMTp/flow-New-Condition-Order-Interface-2.jpg)
+![con-inf](https://missionsoftwarethailand.com/files/flow_inf_newconditionorder.jpg)
 
 ### Check case before send Condition
 |Check Case|Warning Description |
