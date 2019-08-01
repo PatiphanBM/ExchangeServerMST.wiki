@@ -1,5 +1,5 @@
 ### Request/Response Exchange Server
-There are message request, so exchange server will send response back suddenly
+There are message request, so exchange server will send response come back suddenly
 
 ### Request for Get/refresh Order + Excution
 
