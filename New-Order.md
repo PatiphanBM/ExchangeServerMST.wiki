@@ -71,9 +71,9 @@ Map Dropdown Validity to enum
 |OrderSystemType|_[OrderSystemType][OrderSystemType]_||
 |OrderType      |_[OrderType][OrderType]_||
 |Quantity       |long    ||
-|SessSubID      |String  |Text from session dropdown|
+|SessSubID      |String  |index from session dropdown|
 |Side           |_[Side][Side]_||
-|StopCondition  |String  |Text from condition dropdown||
+|StopCondition  |String  |index from condition dropdown||
 |StoplossPrice  |decimal ||
 |StopPrice      |decimal ||
 |StopSymbol     |String  ||
@@ -95,7 +95,7 @@ Map Dropdown Validity to enum
 
 ![StopCondition](https://missionsoftwarethailand.com/files/neworder_1.jpg)
 
-StopCondition ->  Text from condition dropdown StopCondition dialog
+StopCondition ->  index from condition dropdown StopCondition dialog
 
 StopSymbol -> Symbol from StopCondition dialog
 
@@ -105,3 +105,116 @@ StopPrice -> Price from StopCondition dialog
 
 ![Session ](https://missionsoftwarethailand.com/files/neworder_2.jpg)
 
+### Example Message NewOrderRequest (Buy - LIMIT )
+``` JSON5
+
+{
+   "EndMessage":false,
+   "MessageID":"519ac5b9-d0e1-4431-ad2e-e83402d1e7cc",
+   "MessageType":"NewOrderRequest",
+   "Account":"85000428",
+   "BreakEven":0,
+   "ExpirationDate":"\/Date(0)\/",
+   "ID":"931351c3-a8bf-4128-b926-d29b52f94314",
+   "IceBerg":0,
+   "LimitPrice":45.00,
+   "MagicNumber":0,
+   "OrderIDFreewill":null,
+   "OrderSystemType":0,
+   "OrderType":2,
+   "Quantity":100,
+   "SessSubID":"",
+   "Side":0,
+   "StopCondition":null,
+   "StopPrice":0,
+   "StopSymbol":null,
+   "StoplossPrice":0,
+   "Symbol":{
+      "Currency":"THB",
+      "Exchange":"EQUITY",
+      "Name":"PTT"
+   },
+   "TakeprofitPrice":0,
+   "Time":"\/Date(1564675974177+0700)\/",
+   "TimeInForce":12,
+   "TrailingStep":0,
+   "TrustID":""
+}
+
+```
+
+### Example Message NewOrderRequest (Sell - MP)
+``` JSON5
+
+{
+   "EndMessage":false,
+   "MessageID":"8164089e-a001-46cc-887b-8e391c9138cb",
+   "MessageType":"NewOrderRequest",
+   "Account":"85000421",
+   "BreakEven":0,
+   "ExpirationDate":"\/Date(0)\/",
+   "ID":"79648d74-3fed-4776-9163-42a0a44ddfb1",
+   "IceBerg":0,
+   "LimitPrice":0,
+   "MagicNumber":0,
+   "OrderIDFreewill":null,
+   "OrderSystemType":0,
+   "OrderType":0,
+   "Quantity":500,
+   "SessSubID":"",
+   "Side":1,
+   "StopCondition":null,
+   "StopPrice":0,
+   "StopSymbol":null,
+   "StoplossPrice":0,
+   "Symbol":{
+      "Currency":"THB",
+      "Exchange":"EQUITY",
+      "Name":"BBL"
+   },
+   "TakeprofitPrice":0,
+   "Time":"\/Date(1564676675034+0700)\/",
+   "TimeInForce":9,
+   "TrailingStep":0,
+   "TrustID":""
+}
+
+```
+
+### Example Message NewOrderRequest (Buy - LIMIT - StopCondition(S50U19 Bid <= 1080 )  )
+``` JSON5
+
+{
+   "EndMessage":false,
+   "MessageID":"4efd7966-ab05-4cca-b3f5-e28307bfddaa",
+   "MessageType":"NewOrderRequest",
+   "Account":"85000420",
+   "BreakEven":0,
+   "ExpirationDate":"\/Date(0)\/",
+   "ID":"9be03707-91fa-4e06-b70a-91c5309eab82",
+   "IceBerg":0,
+   "LimitPrice":1100.00,
+   "MagicNumber":0,
+   "OrderIDFreewill":null,
+   "OrderSystemType":0,
+   "OrderType":3,
+   "Quantity":1,
+   "SessSubID":"",
+   "Side":2,
+   "StopCondition":"2",
+   "StopPrice":1080.00,
+   "StopSymbol":"S50U19",
+   "StoplossPrice":0,
+   "Symbol":{
+      "Currency":"THB",
+      "Exchange":"DERIVATIVE",
+      "Name":"S50U19"
+   },
+   "TakeprofitPrice":0,
+   "Time":"\/Date(1564676872000+0700)\/",
+   "TimeInForce":0,
+   "TrailingStep":0,
+   "TrustID":""
+}
+
+```
