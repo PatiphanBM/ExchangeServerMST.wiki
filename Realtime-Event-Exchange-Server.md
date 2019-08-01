@@ -20,16 +20,40 @@ event warning message from exchang server, warning Popup message dialog with OK 
 
 ### MessageResponse
 event return result request success or not, for response result ModifyOrderRequset and warning message normally
-### PortfolioResponse (send all list)
-event update PortfolioResponse (auto send from exchange server and resend again if client request)
-### PortfolioEquityResponse (send all list)
-event update PortfolioEquityResponse (auto send from exchange server and resend again if client request)
-### PortfolioEquityCreditBalanceResponse (send all list)
-event update PortfolioEquityCreditBalanceResponse (auto send from exchange server and resend again if client request)
+### PortfolioResponse
+event update PortfolioResponse, update all list (auto send from exchange server and resend again if client request)
+### PortfolioEquityResponse
+event update PortfolioEquityResponse, update all (auto send from exchange server and resend again if client request)
+### PortfolioEquityCreditBalanceResponse
+event update PortfolioEquityCreditBalanceResponse, update all (auto send from exchange server and resend again if client request)
 ### PortfolioStatusResponse
 event update balance info (auto send from exchange server and resend again if client request)
-### DealsResponse (send all list deals )
-event update DealsResponse (auto send from exchange server and resend again if client request)
+### DealsResponse
+event update deals summary , update all list so 1 response update 1 field only "Deals" or "DealsEquity" or "DealsEquityCreditBalance" (auto send from exchange server and resend again if client request)
+
+|  Field | Type |Description|
+|:-|:-|:-|
+| AccountID|String||
+|Deals|[Deal](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#deal)||
+|DealsEquity|[DealEquity](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#DealEquity)||
+|DealsEquityCreditBalance|[DealEquity](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#DealEquity)||
+
+
+
+* Example
+```JSON5
+{
+   "EndMessage":false,
+   "MessageID":"ff47746f-aaf7-46a5-ac07-b9ed2b4268b2",
+   "MessageType":"DealsResponse",
+   "AccountID":"85000428",
+   "Deals":null,
+   "DealsEquity":[
+   ],
+   "DealsEquityCreditBalance":null
+}
+```
+
 ### EditUserPasswordResponse
 response from request to change password login
 ### EditUserPinResponse
