@@ -1,6 +1,6 @@
 ## NewOrderRequest
 #### Flow Display Derivative
-![derivative_UI](https://missionsoftwarethailand.com/files/flow_inf_derivative.jpg)
+![derivative_UI](https://missionsoftwarethailand.com/files/flow_inf_derivative_edit.jpg)
 #### Flow Display Validity
 ![validity_UI](https://missionsoftwarethailand.com/files/flow_inf_validity.jpg)
 #### Flow Display Equity
