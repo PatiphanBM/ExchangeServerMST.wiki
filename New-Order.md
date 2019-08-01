@@ -11,33 +11,6 @@
 **Reference Image : Interface**
 ![equity_UI](https://missionsoftwarethailand.com/files/ui_bar.jpg)
 
-## NewOrderRequest
-|Field | Type | Description |
-|:-|:-|:-|
-|ID             |String  |Uniq order ID|
-|Account        |String  ||
-|BreakEven      |decimal ||
-|ExpirationDate |DateTime||
-|IceBerg        |long    ||
-|LimitPrice     |decimal ||
-|MagicNumber    |decimal ||
-|OrderIDFreewill|String  |OrderNo from exchange|
-|OrderSystemType|_[OrderSystemType][OrderSystemType]_||
-|OrderType      |_[OrderType][OrderType]_||
-|Quantity       |long    ||
-|SessSubID      |String  ||
-|Side           |_[Side][Side]_||
-|StopCondition  |String  ||
-|StoplossPrice  |decimal ||
-|StopPrice      |decimal ||
-|StopSymbol     |String  ||
-|Symbol         |_[Symbol][Symbol]_||
-|TakeProfitPrice|decimal ||
-|Time           |DateTime||
-|TimeInForce    |_[TimeInForce][TimeInForce]_||
-|TrailingStep   |decimal ||
-|TrustID        |String  ||
-
 ### Check case before send New Order
 |Check Case|Derivative|Equity|Warning Description |
 |:-|:-:|:-:|:-|
@@ -84,5 +57,31 @@ Map Dropdown Validity to enum
 |ATC|ATC||
 ||NONE|validity is ''(blank)|
 
+## NewOrderRequest
+|Field | Type | Description |
+|:-|:-|:-|
+|ID             |String  |Uniq order ID|
+|Account        |String  ||
+|BreakEven      |decimal ||
+|ExpirationDate |DateTime||
+|IceBerg        |long    ||
+|LimitPrice     |decimal ||
+|MagicNumber    |decimal ||
+|OrderIDFreewill|String  |OrderNo from exchange|
+|OrderSystemType|_[OrderSystemType][OrderSystemType]_||
+|OrderType      |_[OrderType][OrderType]_||
+|Quantity       |long    ||
+|SessSubID      |String  |Text from session dropdown|
+|Side           |_[Side][Side]_||
+|StopCondition  |String  ||
+|StoplossPrice  |decimal ||
+|StopPrice      |decimal ||
+|StopSymbol     |String  ||
+|Symbol         |_[Symbol][Symbol]_||
+|TakeProfitPrice|decimal ||
+|Time           |DateTime||
+|TimeInForce    |_[TimeInForce][TimeInForce]_||
+|TrailingStep   |decimal ||
+|TrustID        |String  |if checked NVDR, Set value to "2"|
 
 
