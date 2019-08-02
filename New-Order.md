@@ -28,7 +28,8 @@
 |Account is Equity and quantity > boardlot <br/> and quantity mod boardlot > 0 ||✓| Invalid spread quantity |
 |if limit enable <br/> and limit price > 500,000,000 ||✓| Value can not over 500,000,000 |
 |Not stop condition <br/> and OrderType = "Stop" or "StopLimit" ||| Invalid Stop Condition|
-|Order type is ATO and  ||| Cannot send order this type,because not in ATO state.|
+|Order type is ATO <br>and Market is not session open||| Cannot send order this type,because not in ATO state.|
+|Order type is ATC <br>and Market is not session close ||| Cannot send order this type,because not in ATC state. |
 
 Map Dropdown OrderType to enum 
 [OrderType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#OrderType)
