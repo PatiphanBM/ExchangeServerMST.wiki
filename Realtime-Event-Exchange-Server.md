@@ -87,15 +87,43 @@ event update deals summary , update all list so 1 response update 1 field only "
 
 
 
-* Example
+* Example Get Deal Equity account
 ```JSON5
 {
    "EndMessage":false,
-   "MessageID":"ff47746f-aaf7-46a5-ac07-b9ed2b4268b2",
+   "MessageID":"01ca52e7-7c14-4439-8cd0-463b62ebe191",
    "MessageType":"DealsResponse",
-   "AccountID":"85000428",
+   "AccountID":"85000421",
    "Deals":null,
    "DealsEquity":[
+      {
+         "RN":"1",
+         "SecSymbol":"PTT",
+         "confirmno":"18",
+         "dealdate":"20190802",
+         "dealprice":50.500000,
+         "dealtime":"121637",
+         "dealvolume":100,
+         "orderno":"26",
+         "sumclearingfee":0.05,
+         "sumcomm":5.05,
+         "sumtradingfee":0.30,
+         "sumvat":0.38
+      },
+      {
+         "RN":"1",
+         "SecSymbol":"PTT",
+         "confirmno":"22",
+         "dealdate":"20190802",
+         "dealprice":45.000000,
+         "dealtime":"150003",
+         "dealvolume":100,
+         "orderno":"29",
+         "sumclearingfee":0.05,
+         "sumcomm":4.50,
+         "sumtradingfee":0.27,
+         "sumvat":0.34
+      }
    ],
    "DealsEquityCreditBalance":null
 }
