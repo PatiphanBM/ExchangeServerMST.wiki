@@ -30,7 +30,8 @@
 |Not stop condition <br/> and OrderType = "Stop" or "StopLimit" ||| Invalid Stop Condition|
 |Order type is ATO <br>and Market is not session open||| Cannot send order this type,because not in ATO state.|
 |Order type is ATC <br>and Market is not session close ||| Cannot send order this type,because not in ATC state.| 
-|limit is enable <br/>and have symbol in list <br/>and limit price > Ceiling ||| Price can not over ceiling price.|
+|limit is enable<br/>and have symbol in list<br/>and limit price > Ceiling |||Price can not over ceiling price.|
+|limit is enable <br/>and have symbol in list <br/>and limit price < Floor |||Price can not lower floor price.|
 
 Map Dropdown OrderType to enum 
 [OrderType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#OrderType)
