@@ -15,9 +15,17 @@
 
 ![Res-cond](https://missionsoftwarethailand.com/files/flow_condition_response.jpg)
 
+## Case condition to enable modify, cancel and show modify ,cancel icon
+
+![cond](http://www.missionsoftwarethailand.com/files/cond_5.png)
+
+```C#
+order.ExecStatus == StatusCondition.Activated || order.ExecStatus == StatusCondition.Opened
+```
+
 ## NewOrderCondition
 
-|Field | Type | Request | Response |
+|Field | Type | Description | Column Display |
 |:-|:-|:-|:-|
 |ID          |String|Uniq order ID|Uniq order|
 |Account     |String |Account||
@@ -117,6 +125,15 @@
 
 
 ## ModifyOrderConditional
+
+* case symbol tfex
+
+![cond_mo1](http://www.missionsoftwarethailand.com/files/cond_mo1.jpg)
+
+* case symbol equity
+
+![cond_mo1](http://www.missionsoftwarethailand.com/files/cond_mo2.jpg)
+
 |Field | Type | Description |
 |:-|:-|:-|
 |ID             |String |Uniq order ID|
@@ -131,6 +148,7 @@
 |TakeprofitPrice|decimal||
 |TrailingStep   |double ||
 |TrendLinePrice   |decimal||
+|TrustID     |String | if Checked , Set value = "2" |
 
 **Example : ModifyOrderConditional Request**
 ```json5
