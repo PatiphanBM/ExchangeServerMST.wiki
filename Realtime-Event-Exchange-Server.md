@@ -222,6 +222,17 @@ event warning message from exchang server, warning Popup message dialog with OK 
 
 ### MessageResponse
 event return result request success or not, for response result ModifyOrderRequset and warning message normally
+
+if string "Result" is not null, Popup warning
+``` JSON5
+{
+   "EndMessage":false,
+   "MessageID":"fbab0376-1388-46c4-b667-9bc66784aa0f",
+   "MessageType":"MessageResponse",
+   "Result":""
+}
+```
+
 ### PortfolioResponse
 event update PortfolioResponse, update all list (auto send from exchange server and resend again if client request)
 
