@@ -48,10 +48,26 @@ event update PortfolioEquityResponse, update all (auto send from exchange server
 ```JSON5
 {
    "EndMessage":false,
-   "MessageID":"41a45a6a-64ff-4a84-b065-bb408d1c97ba",
+   "MessageID":"58fb1f23-67b7-4648-b8f6-c5fae28a49a8",
    "MessageType":"PortfolioEquityResponse",
    "AccountID":"85000421",
-   "Portfolio":[]
+   "Portfolio":[
+      {
+         "AccountNo":"85000421",
+         "ActualVolume":200,
+         "Amount":9560.94,
+         "AvaiVolume":200.00,
+         "AvgPrice":47.804700,
+         "RN":"3",
+         "SecSymbol":"PTT",
+         "StartPrice":0.00,
+         "StartVolume":0,
+         "Stock_Type":"2",
+         "Stock_Type_Char":"",
+         "TodayRealize":0.00,
+         "TrusteeId":""
+      }
+   ]
 }
 ```
 
