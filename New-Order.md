@@ -1,3 +1,8 @@
+[OrderSystemType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordersystemtype
+[OrderType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordertype
+[Side]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#side
+[TimeInForce]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#timeinforce
+
 ## NewOrderRequest
 #### Flow Display Derivative
 ![derivative_UI](https://missionsoftwarethailand.com/files/flow_inf_derivative_edit2.jpg)
@@ -14,7 +19,7 @@
 ### Check case before send New Order
 |Check Case|Derivative|Equity|Warning Description |
 |:-|:-:|:-:|:-|
-|if limit enable, And limit price <= 0 |✓|✓| Invalid limit price |
+|if limit enable<br>And limit price <= 0 |✓|✓| Invalid limit price |
 |quantity <= 0         ||| Invalid quantity |
 |Not found symbol in list |✓|✓| Invalid symbol |
 |Account is Derivative and quantity > 500   |✓|| Volume can not over 500. |
