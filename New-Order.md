@@ -35,6 +35,8 @@
 |limit is enable <br>and and symbol type is equity<br>and  ||✓| Invalid limit price, tick size allow at ...|
 |symbol type is equity <br>and Iceberg > 0 <br>and (Iceber > quantity or Iceberg < Boardlot or Iceberg < (quantity / 100) or Quantity % Iceberg > 0) |||Invalid iceberg volume|
 |Account is Equity <br> and Quantity < Boardlot <br> and Order type is not limit ||✓| oddlot order allow place order limit only.|
+|Account is Equity<br> and Quantity < Boardlot <br>and Market is not session open||✓| Can not send oddlot order in this state.|
+|Account is Equity<br> and Quantity < Boardlot <br>and TimeInForce not "NONE" ||✓|Can not send oddlot order with TIF|
 
 Map Dropdown OrderType to enum 
 [OrderType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#OrderType)
