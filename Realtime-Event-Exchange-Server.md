@@ -223,7 +223,7 @@ event warning message from exchang server, warning Popup message dialog with OK 
 ### MessageResponse
 event return result request success or not, for response result ModifyOrderRequset and warning message normally
 
-if string "Result" is not null, Popup warning
+if Value "Result" is not empty, Popup dialog warning with message "Result" 
 ``` JSON5
 {
    "EndMessage":false,
