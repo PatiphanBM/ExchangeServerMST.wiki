@@ -220,6 +220,16 @@ event warning message from exchang server, warning Popup message dialog with OK 
 |Info|String|  Message warning  |
 |Exit|Boolean|  after click ok dialog warning if value "true" Force logout web |
 
+```JSON5
+{
+   "EndMessage":false,
+   "MessageID":"bfd5b4f1-0594-46a7-99f0-df33ae082533",
+   "MessageType":"ServerInfoMessage",
+   "Exit":true,
+   "Info":"Another user logged in with the same credentials"
+}
+```
+
 ### MessageResponse
 event return result request success or not, for response result ModifyOrderRequset and warning message normally
 
