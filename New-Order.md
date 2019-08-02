@@ -41,7 +41,11 @@
 |Account is Equity<br>and Order type is Limit<br>and IceBerg > 0<br>and Market is not Session Open ||✓| Can not send iceberg in this state.|
 |OrderType is ATO<br>OrderType is not ATC and Limit<br>and Market is not Session Open ||| Can not send order in this state.|
 |Account is Equity<br>and OderType is Limit<br>and TimeInForce not "NONE"<br>and Market is not Session Open ||✓|Can not send limit order with TIF in this state.|
-|Account is Equity<br>and NVDR is checked<br> ||| |
+|if Account is Equity<br>and NVDR is checked<br>and symbol can't send NVDR<br>if Symbol can sell order only |||symbol allow trade NVDR sell order only |
+|Symbol can't trade in NVDR ||| symbol not allow trade NVDR.|
+|Account is Equity<br>and Market session is close<br>and and OderType is not ATC & Limit||✓| Can not send order in this state.|
+|Account is Equity and Market session is close ||✓| Can not send order in this state.|
+|Invalid pin ||| pintext, "Error"|
 
 Map Dropdown OrderType to enum 
 [OrderType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#OrderType)
