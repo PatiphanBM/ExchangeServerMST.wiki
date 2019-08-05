@@ -48,3 +48,6 @@
 - [Flow Display Equity](https://github.com/PatiphanBM/ExchangeServerMST/wiki/New-Order#flow-display-equity)
 # [Alert](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Alert)
 # [News](https://github.com/PatiphanBM/ExchangeServerMST/wiki/News)
+# [Modify Order Request](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Modify-Order-Request)
+# [Request Response Exchange Server](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Request-Response-Exchange-Server)
+# [Realtime Event Exchange Server](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server)
