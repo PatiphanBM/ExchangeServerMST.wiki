@@ -42,10 +42,20 @@
 |OrderType is ATO<br>OrderType is not ATC and Limit<br>and Market is not Session Open ||| Can not send order in this state.|
 |Account is Equity<br>and OderType is Limit<br>and TimeInForce not "NONE"<br>and Market is not Session Open ||✓|Can not send limit order with TIF in this state.|
 |if Account is Equity<br>and NVDR is checked<br>and symbol can't send NVDR<br>if Symbol can sell order only |||symbol allow trade NVDR sell order only |
-|Symbol can't trade in NVDR ||| symbol not allow trade NVDR.|
+|Symbol can't trade in NVDR ||✓| symbol not allow trade NVDR.|
 |Account is Equity<br>and Market session is close<br>and and OderType is not ATC & Limit||✓| Can not send order in this state.|
 |Account is Equity and Market session is close ||✓| Can not send order in this state.|
-|Invalid pin ||| pintext, "Error"|
+|Invalid pin |✓|✓| pintext, "Error"|
+
+**How to check symbol available to send NVDR flag**
+Get field "NVDR" in symbol list form datafeed, Compare with Order [Side](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#side)
+
+|Type|value|
+|:-|:-|
+|ALL|0|
+|SELL_ONLY|1|
+|NONE|2|
+
 
 Map Dropdown OrderType to enum 
 [OrderType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#OrderType)
