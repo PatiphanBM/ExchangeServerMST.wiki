@@ -57,7 +57,7 @@ Get field "NVDR" in symbol list form datafeed, Compare with Order [Side](https:/
 |SELL_ONLY|1|
 |NONE|2|
 
-Example : Symbol "XYZ" NVDR value is 1 Order side is buy this symbol can't  send because this symbol support sell only
+Example : Symbol "XYZ" NVDR value is 1, Order side is buy this symbol can't  send because this symbol support sell only
 
 Map Dropdown OrderType to enum 
 [OrderType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#OrderType)
