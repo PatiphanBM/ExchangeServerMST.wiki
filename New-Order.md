@@ -27,35 +27,37 @@
 |Account is Equity and quantity > 10,000,000  ||✓| Volume can not over 10,000,000 .|
 |Account is Equity and quantity > boardlot <br/> and quantity mod boardlot > 0 ||✓| Invalid spread quantity |
 |if limit enable <br/> and limit price > 500,000,000 ||✓| Value can not over 500,000,000 |
-|Not stop condition <br/> and OrderType = "Stop" or "StopLimit" ||| Invalid Stop Condition|
-|Order type is ATO <br>and Market is not session open||| Cannot send order this type,because not in ATO state.|
-|Order type is ATC <br>and Market is not session close ||| Cannot send order this type,because not in ATC state.| 
-|limit is enable<br/>and have symbol in list<br/>and limit price > Ceiling |||Price can not over ceiling price.|
-|limit is enable <br/>and have symbol in list <br/>and limit price < Floor |||Price can not lower floor price.|
+|Not stop condition <br/> and OrderType = "Stop" or "StopLimit" |✓|✓| Invalid Stop Condition|
+|Order type is ATO <br>and Market is not session open|✓|✓| Cannot send order this type,because not in ATO state.|
+|Order type is ATC <br>and Market is not session close |✓|✓| Cannot send order this type,because not in ATC state.| 
+|limit is enable<br/>and have symbol in list<br/>and limit price > Ceiling |✓|✓|Price can not over ceiling price.|
+|limit is enable <br/>and have symbol in list <br/>and limit price < Floor |✓|✓|Price can not lower floor price.|
 |limit is enable <br>and and symbol type is equity<br>and Spread Price != 0||✓| Invalid limit price, tick size allow at ...|
-|symbol type is equity <br>and Iceberg > 0 <br>and (Iceber > quantity or Iceberg < Boardlot or Iceberg < (quantity / 100) or Quantity % Iceberg > 0) |||Invalid iceberg volume|
+|symbol type is equity <br>and Iceberg > 0 <br>and (Iceber > quantity or Iceberg < Boardlot or Iceberg < (quantity / 100) or Quantity % Iceberg > 0) |✓|✓|Invalid iceberg volume|
 |Account is Equity <br> and Quantity < Boardlot <br> and Order type is not limit ||✓| oddlot order allow place order limit only.|
 |Account is Equity<br>and Quantity < Boardlot <br>and Market is not session open||✓| Can not send oddlot order in this state.|
 |Account is Equity<br>and Quantity < Boardlot <br>and TimeInForce not "NONE" ||✓|Can not send oddlot order with TIF|
 |Account is Equity<br>and Quantity < Boardlot <br>and IceBerg > 0 ||✓| Can not send oddlot order with iceberg.|
 |Account is Equity<br>and Order type is Limit<br>and IceBerg > 0<br>and Market is not Session Open ||✓| Can not send iceberg in this state.|
-|OrderType is ATO<br>OrderType is not ATC and Limit<br>and Market is not Session Open ||| Can not send order in this state.|
-|Account is Equity<br>and OderType is Limit<br>and TimeInForce not "NONE"<br>and Market is not Session Open ||✓|Can not send limit order with TIF in this state.|
-|if Account is Equity<br>and NVDR is checked<br>and symbol can't send NVDR<br>if Symbol can sell order only |||symbol allow trade NVDR sell order only |
+|OrderType is ATO<br>OrderType is not ATC and Limit<br>and Market is not Session Open |✓|✓| Can not send order in this state.|
+|Account is Equity<br>and OderType is Limit<br>and TimeInForce not "NONE"<br>and Market is not Session Open |✓|✓|Can not send limit order with TIF in this state.|
+|if Account is Equity<br>and NVDR is checked<br>and symbol can't send NVDR<br>if Symbol can sell order only |✓|✓|symbol allow trade NVDR sell order only |
 |Symbol can't trade in NVDR ||✓| symbol not allow trade NVDR.|
 |Account is Equity<br>and Market session is close<br>and and OderType is not ATC & Limit||✓| Can not send order in this state.|
 |Account is Equity and Market session is close ||✓| Can not send order in this state.|
 |Invalid pin |✓|✓| pintext, "Error"|
 
 **How to check symbol available to send NVDR flag**
+
 Get field "NVDR" in symbol list form datafeed, Compare with Order [Side](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#side)
 
-|Type|value|
+|Type|Value|
 |:-|:-|
 |ALL|0|
 |SELL_ONLY|1|
 |NONE|2|
 
+Example : Symbol "XYZ" NVDR value is 1 Order side is buy this symbol can't  send because this symbol support sell only
 
 Map Dropdown OrderType to enum 
 [OrderType](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#OrderType)
