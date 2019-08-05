@@ -21,7 +21,7 @@
 |Check Case|Derivative|Equity|Warning Description |
 |:-|:-:|:-:|:-|
 |if limit enable<br>And limit price <= 0 |✓|✓| Invalid limit price |
-|quantity <= 0         ||| Invalid quantity |
+|quantity <= 0         |✓|✓| Invalid quantity |
 |Not found symbol in list |✓|✓| Invalid symbol |
 |Account is Derivative and quantity > 500   |✓|| Volume can not over 500. |
 |Account is Equity and quantity > 10,000,000  ||✓| Volume can not over 10,000,000 .|
