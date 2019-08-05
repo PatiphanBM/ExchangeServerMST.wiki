@@ -49,5 +49,6 @@
 # [Alert](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Alert)
 # [News](https://github.com/PatiphanBM/ExchangeServerMST/wiki/News)
 # [Modify Order Request](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Modify-Order-Request)
+- [Condition to enable modify order and show icon modify order](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Modify-Order-Request#condition-to-enable-modify-order-and-show-icon-modify-order)
 # [Request Response Exchange Server](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Request-Response-Exchange-Server)
 # [Realtime Event Exchange Server](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server)
