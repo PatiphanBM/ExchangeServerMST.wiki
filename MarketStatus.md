@@ -802,8 +802,12 @@ get all lists market status
 ```
 
 
+
+
 ### SessionStauts
 feature subscribe for receive **marketstatus realtime**  (same subscribes / tick symbol) 
+
+![flow_session](https://www.missionsoftwarethailand.com/files/flow_session.png)
 
 **Example subscribe request**
 
