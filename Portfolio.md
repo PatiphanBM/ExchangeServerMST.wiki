@@ -160,3 +160,5 @@ MessageType : "PortfolioStatusResponse"<br />
 |PortfolioStatusEquity|[PortfolioStatusEquity](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#PortfolioStatusEquity)||
 |PortfolioStatusEquityCreditBalance|[PortfolioStatusEquityCreditBalance](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#PortfolioStatusEquityCreditBalance)||
 
+## Detail and Example  get portfolio
+[request / response](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Request-Response-Exchange-Server#request-for-getrefresh-portfolio)
