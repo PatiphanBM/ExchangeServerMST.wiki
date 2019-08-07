@@ -1,7 +1,7 @@
 ### MarketStatus
 Request / Response message for **DataServer**
 
-### MarketStaus Request Response
+### MarketStatus Request Response
 get all lists market status
 
 **Example MarketStatusRequest**
