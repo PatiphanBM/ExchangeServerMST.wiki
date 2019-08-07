@@ -77,3 +77,6 @@
 - [PortfolioStatusResponse](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server#portfoliostatusresponse)
 - [DealsResponse](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server#dealsresponse)
 - [NewOrderCondition](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server#newordercondition)
+# [MarketStatus](https://github.com/PatiphanBM/ExchangeServerMST/wiki/MarketStatus)
+- [MarketStatus Request Response](https://github.com/PatiphanBM/ExchangeServerMST/wiki/MarketStatus#marketstatus-request-response)
+- [SessionStatus](https://github.com/PatiphanBM/ExchangeServerMST/wiki/MarketStatus#sessionstatus)
