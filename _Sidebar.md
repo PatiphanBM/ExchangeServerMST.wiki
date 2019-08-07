@@ -41,6 +41,7 @@
 ](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#flow--newconditionorder-interface)
 - [Check case before send Condition](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#check-case-before-send-condition)
 - [Flow : Send Conditional Order](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#flow--send-conditional-order)
+
 # [Order](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Order)
 - [NewOrderRequest](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Order#neworderrequest)
   - [Flow Display Derivative](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Order#flow-display-derivative)
@@ -53,12 +54,14 @@
 - [Modify Order Request](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Order#modify-order-request)
   - [Condition to enable modify order and show icon modify order](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Order#condition-to-enable-modify-order-and-show-icon-modify-order)
 - [Cancle Order Request](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Order#cancle-order-request)
+
 # [Alert](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Alert)
+
 # [News](https://github.com/PatiphanBM/ExchangeServerMST/wiki/News)
 - [News Reader](https://github.com/PatiphanBM/ExchangeServerMST/wiki/News#news-reader)
 - [News Setting](https://github.com/PatiphanBM/ExchangeServerMST/wiki/News#news-setting)
 - [Flow News Interface](https://github.com/PatiphanBM/ExchangeServerMST/wiki/News#flow-news-interface)
-- [Condition to enable modify order and show icon modify order](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Modify-Order-Request#condition-to-enable-modify-order-and-show-icon-modify-order)
+
 # [Request Response Exchange Server](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Request-Response-Exchange-Server)
 - [Request for Get/refresh Order + Excution](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Request-Response-Exchange-Server#request-for-getrefresh-order--excution)
 - [Response message "ActiveOrderResponse"](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Request-Response-Exchange-Server#response-message-activeorderresponse)
@@ -66,6 +69,7 @@
 -[Response message portfolio](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Request-Response-Exchange-Server#response-message-portfolio)
 - [Request for Get/refresh Deals summary](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Request-Response-Exchange-Server#request-for-getrefresh-deals-summary)
 - [Response message "DealsResponse"](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Request-Response-Exchange-Server#response-message-dealsresponse)
+
 # [Realtime Event Exchange Server](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server)
 - [Execution](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server#execution)
 - [Account](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server#account)
@@ -77,6 +81,7 @@
 - [PortfolioStatusResponse](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server#portfoliostatusresponse)
 - [DealsResponse](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server#dealsresponse)
 - [NewOrderCondition](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Realtime-Event-Exchange-Server#newordercondition)
+
 # [MarketStatus](https://github.com/PatiphanBM/ExchangeServerMST/wiki/MarketStatus)
 - [MarketStatus Request Response](https://github.com/PatiphanBM/ExchangeServerMST/wiki/MarketStatus#marketstatus-request-response)
 - [SessionStatus](https://github.com/PatiphanBM/ExchangeServerMST/wiki/MarketStatus#sessionstatus)
