@@ -305,3 +305,8 @@ StopPrice -> Price from StopCondition dialog
 ```
 
 ## Cancle Order Request
+|Field|Type|Description|
+|:-|:-|:-|
+|ID |String ||
+|OrderSystemType |OrderSystemType ||
+|RequestID |String||
