@@ -322,6 +322,6 @@ if Value "Result" is not empty, Popup dialog warning with message "Result"
 ## Cancle Order Request
 |Field|Type|Description|
 |:-|:-|:-|
-|ID |String ||
+|ID |String |ID of order to Cnacle|
 |OrderSystemType |OrderSystemType ||
 |RequestID |String||
