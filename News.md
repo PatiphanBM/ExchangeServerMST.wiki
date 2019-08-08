@@ -9,4 +9,4 @@
 
 ### Flow News Interface
 
-![news_set_bar](https://missionsoftwarethailand.com/files/flow_news_inf.jpg)
+![news_set_bar](https://missionsoftwarethailand.com/files/news_inf_edit.jpg)
