@@ -322,9 +322,9 @@ if Value "Result" is not empty, Popup dialog warning with message "Result"
 ## Cancle Order Request
 |Field|Type|Description|
 |:-|:-|:-|
-|ID |String |ID of order to Cnacle|
+|ID |String |ID of order to Cancle|
 |OrderSystemType |OrderSystemType ||
-|RequestID |String||
+|RequestID |String|New unique ID|
 
 **Example : Cancle Order**
 ```json5
