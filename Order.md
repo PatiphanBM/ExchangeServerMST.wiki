@@ -303,6 +303,18 @@ StopPrice -> Price from StopCondition dialog
    "TrustID":""
 }
 ```
+### MessageResponse
+event return result request success or not, for response result ModifyOrderRequset and warning message normally
+
+if Value "Result" is not empty, Popup dialog warning with message "Result" 
+``` JSON5
+{
+   "EndMessage":false,
+   "MessageID":"6c406398-ee8e-44be-ba35-08e336a264cd", // Request ID from Modify
+   "MessageType":"MessageResponse",
+   "Result":""
+}
+```
 
 ## Cancle Order Request
 |Field|Type|Description|
