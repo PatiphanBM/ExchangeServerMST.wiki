@@ -315,6 +315,9 @@ if Value "Result" is not empty, Popup dialog warning with message "Result"
    "Result":""
 }
 ```
+### Flow Modify Process
+
+![news_reader](https://missionsoftwarethailand.com/files/modify_process.jpg)
 
 ## Cancle Order Request
 |Field|Type|Description|
