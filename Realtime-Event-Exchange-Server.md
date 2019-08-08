@@ -385,4 +385,4 @@ event update order, Message data is [NewOrderRequest](https://github.com/Patipha
 * TrustID
 
 ### NewOrderCondition
-event update condition order, update any info [NewOrderCondition](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#newordercondition)
+event update condition order, Message data is [NewOrderCondition](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#newordercondition) , update any info.
