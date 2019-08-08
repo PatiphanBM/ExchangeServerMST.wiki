@@ -325,3 +325,15 @@ if Value "Result" is not empty, Popup dialog warning with message "Result"
 |ID |String |ID of order to Cnacle|
 |OrderSystemType |OrderSystemType ||
 |RequestID |String||
+
+**Example : Cancle Order**
+```json5
+{
+   "EndMessage":false,
+   "MessageID":"418e39b9-70e1-47f2-bb77-e4faff7475aa",
+   "MessageType":"CancelOrderRequest",
+   "ID":"12793bf1-acb6-49dd-8644-9112f3813ed0",
+   "OrderSystemType":0,
+   "RequestID":"99836b6d-1112-4082-9fa1-e372c60c55b4"
+}
+```
