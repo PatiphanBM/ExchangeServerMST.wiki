@@ -326,7 +326,7 @@ event update deals summary , update all list so 1 response update 1 field only "
 
 
 
-* Example Get Deal Equity account
+* Example Response Deal Equity account
 ```JSON5
 {
    "EndMessage":false,
