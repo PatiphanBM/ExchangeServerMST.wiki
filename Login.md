@@ -515,19 +515,19 @@ EquityCreditBalance
 |IceBerg|long||
 |LimitPrice|decimal||
 |MagicNumber|decimal||
-|OrderIDFreewill|String||
+|OrderIDFreewill|String|OrderNo|
 |OrderSystemType|_[OrderSystemType][OrderSystemType]_||
 |OrderType|_[OrderType][OrderType]_||
 |Quantity|long||
 |SessSubID|String||
-|Side|_[Side][Side]_||
+|Side|_[Side][Side]_| Side|
 |StopCondition|String||
 |StoplossPrice|decimal||
 |StopPrice|decimal||
 |StopSymbol|String||
 |Symbol|_[Symbol][Symbol]_||
 |TakeProfitPrice|decimal||
-|Time|DateTime||
+|Time|DateTime| Time |
 |TimeInForce|_[TimeInForce][TimeInForce]_||
 |TrailingStep|decimal||
 |TrustID|String||
@@ -537,14 +537,14 @@ EquityCreditBalance
 |:-|:-|:-|
 |AverrageFillPrice|decimal||
 |CancelledQuantity|long||
-|FilledQuantity|long||
+|FilledQuantity|long|Filled quantity|
 |LastOderID|String||
 |LastPrice|decimal||
 |LastQuantity|long||
 |LeaveQuantity|long||
-|Message|String||
+|Message|String| Text |
 |OderID|String||
-|Status|_[Status][Status]_||
+|Status|_[Status][Status]_|Status|
 |Time|DateTime||
 |TrustID|String||
 
