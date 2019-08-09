@@ -179,12 +179,12 @@ Report trade summary for Account derivative
 |AvgPrice| decimal| |
 |CommByDeal| decimal| FeeComm |
 |CommVatByDeal| decimal| Amount(Bath)|
-|InstruSymbol| String| |
-|MatchPrice| decimal| |
-|MathQty| decimal| |
+|InstruSymbol| String| Symbol |
+|MatchPrice| decimal| MatchPrice |
+|MathQty| decimal| Volume |
 |OpenCloseFlag| String| |
 |OrderNo| decimal| |
-|Side| String| |
+|Side| String| Side |
 |VatBydeal| decimal| VAT |
 
 ### DealEquity
