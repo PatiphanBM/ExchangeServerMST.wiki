@@ -177,15 +177,15 @@ Report trade summary for Account derivative
 |Field | Type | Description |
 |:-|:-|:-|
 |AvgPrice| decimal| |
-|CommByDeal| decimal| |
-|CommVatByDeal| decimal| |
+|CommByDeal| decimal| FeeComm |
+|CommVatByDeal| decimal| Amount(Bath)|
 |InstruSymbol| String| |
 |MatchPrice| decimal| |
 |MathQty| decimal| |
 |OpenCloseFlag| String| |
 |OrderNo| decimal| |
 |Side| String| |
-|VatBydeal| decimal| |
+|VatBydeal| decimal| VAT |
 
 ### DealEquity
 Report trade summary for Account equity
@@ -194,16 +194,16 @@ Report trade summary for Account equity
 |:-|:-|:-|
 |confirmno| String| |
 |dealdate| String| |
-|dealprice| decimal| |
+|dealprice| decimal| MatchPrice |
 |dealtime| String| |
-|dealvolume| decimal| |
+|dealvolume| decimal| Volume |
 |orderno| String| |
 |RN| String| |
 |SecSymbol| String| |
 |sumclearingfee| decimal| |
-|sumcomm| decimal| |
+|sumcomm| decimal| Fee |
 |sumtradingfee| decimal| |
-|sumvat| decimal| |
+|sumvat| decimal| VAT |
 
 ### Portfolio
 Portfolio/Position for derivative
