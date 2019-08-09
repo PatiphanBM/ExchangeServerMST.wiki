@@ -384,5 +384,42 @@ event update order, Message data is [NewOrderRequest](https://github.com/Patipha
 * IceBerg
 * TrustID
 
+``` JSON5
+
+{
+   "EndMessage":false,
+   "MessageID":"4dc2c9d0-1db6-479e-8663-08fae3a7ef23",
+   "MessageType":"OrderUpdate",
+   "Account":"85000421",
+   "BreakEven":0,
+   "ExpirationDate":"\/Date(0)\/",
+   "ID":"931351c3-a8bf-4128-b926-d29b52f94314",
+   "IceBerg":0,
+   "LimitPrice":45.00,
+   "MagicNumber":0,
+   "OrderIDFreewill":null,
+   "OrderSystemType":0,
+   "OrderType":2,
+   "Quantity":100,
+   "SessSubID":"",
+   "Side":0,
+   "StopCondition":null,
+   "StopPrice":0,
+   "StopSymbol":null,
+   "StoplossPrice":0,
+   "Symbol":{
+      "Currency":"THB",
+      "Exchange":"EQUITY",
+      "Name":"PTT"
+   },
+   "TakeprofitPrice":0,
+   "Time":"\/Date(1564675974177+0700)\/",
+   "TimeInForce":12,
+   "TrailingStep":0,
+   "TrustID":""
+}
+
+```
+
 ### NewOrderCondition
 event update condition order, Message data is [NewOrderCondition](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Condition-Order#newordercondition) , update any info.
