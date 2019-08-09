@@ -397,7 +397,7 @@ event update order, Message data is [NewOrderRequest](https://github.com/Patipha
    "IceBerg":0,
    "LimitPrice":45.00,
    "MagicNumber":0,
-   "OrderIDFreewill":null,
+   "OrderIDFreewill":2014,
    "OrderSystemType":0,
    "OrderType":2,
    "Quantity":100,
