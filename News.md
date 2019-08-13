@@ -1,8 +1,8 @@
 ## News Reader
 
-![news_reader2](https://missionsoftwarethailand.com/files/news_reader.png)
+![news_reader_2](https://missionsoftwarethailand.com/files/news_reader_1.png)
 
-![news_set_bar2](https://missionsoftwarethailand.com/files/news_reader2.png)
+![news_set_bar2](https://missionsoftwarethailand.com/files/news_reader_2.png)
 
 ## News Setting
 
