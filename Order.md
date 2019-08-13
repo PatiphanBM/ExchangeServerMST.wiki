@@ -363,6 +363,11 @@ StopPrice -> Price from StopCondition dialog
 3. always hide at Execution->"Status" is Filled or account type is **Derivative** or "OrderType" is **ATO** or "OrderType" is **ATC** or MarketStatus is PreOpen or MarketStatus is PreClose
 4. always hide at account type is **Derivative**.
 
+DropdownItems OrderType Modify Dialog
+- if MarketStatus is PreOpen --> "Limit" , "ATO"
+- if MarketStatus is PreClose --> "Limit" , "ATC"
+- Other case  --> "Limit" , "ATC" , "MKT" , "MTL"
+
 |Field | Type | Description |
 |:-|:-|:-|
 |ID|String|ID of order to modify|
