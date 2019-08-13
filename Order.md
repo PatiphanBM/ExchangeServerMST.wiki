@@ -17,6 +17,8 @@
 **Reference Image : Interface**
 ![equity_UI](https://missionsoftwarethailand.com/files/ui_bar.jpg)
 
+![NewOrderRequest_flow](https://www.missionsoftwarethailand.com/files/NewOrderRequest_flow.jpg)
+
 ### Check case before send New Order
 |Check Case|Derivative|Equity|Warning Description |
 |:-|:-:|:-:|:-|
