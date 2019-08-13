@@ -1,10 +1,11 @@
 ## News Reader
 
-![news_reader](https://missionsoftwarethailand.com/files/news_reader.png)
+![news_reader2](https://missionsoftwarethailand.com/files/news_reader.png)
+
+![news_set_bar2](https://missionsoftwarethailand.com/files/news_reader2.png)
 
 ## News Setting
 
-![news_set_bar](https://missionsoftwarethailand.com/files/news_setting_bar.png)
 ![news_set_bar](https://missionsoftwarethailand.com/files/news_setting.png)
 
 ### Flow News Interface
