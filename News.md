@@ -11,3 +11,8 @@
 ### Flow News Interface
 
 ![news_set_bar](https://missionsoftwarethailand.com/files/news_inf_edit.jpg)
+
+API get lists RSS Feed
+[https://www.missionsoftwarethailand.com/exchangews_test/serviceapi.aspx?cmd=RSS_FEED](https://www.missionsoftwarethailand.com/exchangews_test/serviceapi.aspx?cmd=RSS_FEED)
+
+ - Lists split by "**|**"
