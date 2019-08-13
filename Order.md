@@ -253,6 +253,84 @@ StopPrice -> Price from StopCondition dialog
 }
 
 ```
+
+### Example Message NewOrderRequest (GOZ19 OPEN Long Limit )
+``` JSON5
+
+{
+   "EndMessage":false,
+   "MessageID":"b15d5083-4126-4b07-a6b6-102bab4f277e",
+   "MessageType":"NewOrderRequest",
+   "Account":"85000110",
+   "BreakEven":0,
+   "ExpirationDate":"\/Date(0)\/",
+   "ID":"467301a6-c017-40a6-95ef-e15b075b8755",
+   "IceBerg":0,
+   "LimitPrice":1300.00,
+   "MagicNumber":0,
+   "OrderIDFreewill":null,
+   "OrderSystemType":0,
+   "OrderType":2,
+   "Quantity":1,
+   "SessSubID":"",
+   "Side":2,
+   "StopCondition":null,
+   "StopPrice":0,
+   "StopSymbol":null,
+   "StoplossPrice":0,
+   "Symbol":{
+      "Currency":"THB",
+      "Exchange":"DERIVATIVE",
+      "Name":"GOZ19"
+   },
+   "TakeprofitPrice":0,
+   "Time":"\/Date(1565697085717+0700)\/",
+   "TimeInForce":0,
+   "TrailingStep":0,
+   "TrustID":""
+}
+
+```
+
+### Example Message NewOrderRequest (GOZ19 OPEN Long MP)
+``` JSON5
+
+{
+   "EndMessage":false,
+   "MessageID":"eb3a70e0-9834-4acf-b234-ff2ce06e0d04",
+   "MessageType":"NewOrderRequest",
+   "Account":"85000110",
+   "BreakEven":0,
+   "ExpirationDate":"\/Date(0)\/",
+   "ID":"7d080e36-77ae-4194-b9d9-4e6ef7805bf5",
+   "IceBerg":0,
+   "LimitPrice":0,
+   "MagicNumber":0,
+   "OrderIDFreewill":null,
+   "OrderSystemType":0,
+   "OrderType":0,
+   "Quantity":1,
+   "SessSubID":"",
+   "Side":2,
+   "StopCondition":null,
+   "StopPrice":0,
+   "StopSymbol":null,
+   "StoplossPrice":0,
+   "Symbol":{
+      "Currency":"THB",
+      "Exchange":"DERIVATIVE",
+      "Name":"GOZ19"
+   },
+   "TakeprofitPrice":0,
+   "Time":"\/Date(1565697637509+0700)\/",
+   "TimeInForce":0,
+   "TrailingStep":0,
+   "TrustID":""
+}
+
+```
+
+
 ## Modify Order Request
 
 ### Condition to enable modify order and show icon modify order
