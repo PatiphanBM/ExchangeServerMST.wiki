@@ -347,6 +347,19 @@ StopPrice -> Price from StopCondition dialog
                                 && (execution.Status == CommonExchange.Status.Opened || execution.Status == CommonExchange.Status.PartialFilled || execution.Status == CommonExchange.Status.Activated || execution.Status == CommonExchange.Status.Filled)
 ```
 
+### Flow event Modify Order
+![flow modify]( https://www.missionsoftwarethailand.com/files/modifyOrder_flow.jpg)
+
+### Model dialog modify
+![model_modify](https://www.missionsoftwarethailand.com/files/model_modify.jpg)
+
+**Condition visible / hide each panel modify**
+1. hide at Execution->"Status" is Filled 
+2. always hide at Execution->"Status" is Filled . and visible at "OrderType" is **Limit** or **StopLimit** or **Market** or **ATO** or **ATC** or **MKT** or **MTL**
+     - **Input LimitPrice** enable at "OrderType" is **Limit** or **StopLimit**   
+3. always hide at Execution->"Status" is Filled or account type is **Derivative** or "OrderType" is **ATO** or "OrderType" is **ATC** or MarketStatus is PreOpen or MarketStatus is PreClose
+4. always hide at account type is **Derivative**.
+
 |Field | Type | Description |
 |:-|:-|:-|
 |ID|String|ID of order to modify|
@@ -355,7 +368,7 @@ StopPrice -> Price from StopCondition dialog
 |IceBerg|long||
 |LimitPrice|decimal||
 |StopPrice|decimal||
-|Filled|Boolean|if Execution staus = Fill , Set true|
+|Filled|Boolean|if Execution staus = Filled , Set true|
 |OrderType|_[OrderType][OrderType]_||
 |Quantity|long||
 |TimeInForce|_[TimeInForce][TimeInForce]_||
