@@ -162,3 +162,56 @@ MessageType : "PortfolioStatusResponse"<br />
 
 ## Detail and Example  get portfolio
 [request / response](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Request-Response-Exchange-Server#request-for-getrefresh-portfolio)
+
+
+### Close Position Portfolio
+## Derivative 
+send order market to clear position
+1. check and get quantity from "Avail Volume"
+2. create order market
+- Side  -->  if Portfolio Long , Side is "CloseShort" .  if Portfolio Short, Side is "CloseLong" 
+- OrderType --> Market
+- LimitPrice --> 0
+- TimeInForce --> DAY
+- Quantity --> get quantity from "Avail Volume"
+- ExpirationDate --> UNIX timestamp start (0)
+- Time --> UTC timestamp now
+
+**Example send close position (CloseLong) from image below**
+![close_pos1](https://www.missionsoftwarethailand.com/files/close_pos_1.jpg)
+
+```JSON5
+{
+   "EndMessage":false,
+   "MessageID":"c55ef2bc-2e35-4ea8-820e-9d2ca2042d0f",
+   "MessageType":"NewOrderRequest",
+   "Account":"85000420",
+   "BreakEven":0,
+   "ExpirationDate":"\/Date(0)\/",
+   "ID":"90bb1870-ab7f-478d-b277-d1a3aec11a1f",
+   "IceBerg":0,
+   "LimitPrice":0,
+   "MagicNumber":0,
+   "OrderIDFreewill":null,
+   "OrderSystemType":0,
+   "OrderType":0,
+   "Quantity":3,
+   "SessSubID":null,
+   "Side":4,
+   "StopCondition":null,
+   "StopPrice":0,
+   "StopSymbol":null,
+   "StoplossPrice":0,
+   "Symbol":{
+      "Currency":"THB",
+      "Exchange":"DERIVATIVE",
+      "Name":"S50U19"
+   },
+   "TakeprofitPrice":0,
+   "Time":"\/Date(1566135821633+0700)\/",
+   "TimeInForce":0,
+   "TrailingStep":0,
+   "TrustID":""
+}
+
+```
