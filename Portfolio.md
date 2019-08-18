@@ -177,7 +177,7 @@ send order market to clear position
 - ExpirationDate --> UNIX timestamp start (0)
 - Time --> UTC timestamp now
 
-**Example send close position (CloseLong) from image below**
+**Example send close position (CloseLong) to clear position Short from image below**
 ![close_pos1](https://www.missionsoftwarethailand.com/files/close_pos_1.jpg)
 
 ```JSON5
