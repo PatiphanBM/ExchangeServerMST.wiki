@@ -168,7 +168,7 @@ MessageType : "PortfolioStatusResponse"<br />
 ## Derivative 
 send order market to clear position
 1. check and get quantity from "Avail Volume"
-2. create order market
+2. create order type market
 - Side  -->  if Portfolio Long , Side is "CloseShort" .  if Portfolio Short, Side is "CloseLong" 
 - OrderType --> Market
 - LimitPrice --> 0
@@ -195,7 +195,7 @@ send order market to clear position
    "OrderIDFreewill":null,
    "OrderSystemType":0,
    "OrderType":0,
-   "Quantity":3,
+   "Quantity":1,
    "SessSubID":null,
    "Side":4,
    "StopCondition":null,
@@ -214,4 +214,55 @@ send order market to clear position
    "TrustID":""
 }
 
+```
+
+## Equity 
+send order sell market to clear position 
+1. check and get quantity from "Avail Volume"
+2. create order type market
+- Side  -->  Sell
+- OrderType --> Market
+- LimitPrice --> 0
+- TimeInForce --> DAY
+- Quantity --> get quantity from "Avail Volume"
+- ExpirationDate --> UNIX timestamp start (0)
+- Time --> UTC timestamp now
+
+![close_pos1](https://www.missionsoftwarethailand.com/files/close_pos_2.jpg)
+
+**Example send sell order type market**
+
+```JSON5
+{
+   "EndMessage":false,
+   "MessageID":"a1f257fb-c721-480b-919c-aa49c8ceb394",
+   "MessageType":"NewOrderRequest",
+   "Account":"85000420",
+   "BreakEven":0,
+   "ExpirationDate":"\/Date(0)\/",
+   "ID":"db361e18-71a9-4c70-8f23-bc6c523363b8",
+   "IceBerg":0,
+   "LimitPrice":0,
+   "MagicNumber":0,
+   "OrderIDFreewill":null,
+   "OrderSystemType":0,
+   "OrderType":0,
+   "Quantity":100,
+   "SessSubID":"",
+   "Side":3,
+   "StopCondition":null,
+   "StopPrice":0,
+   "StopSymbol":null,
+   "StoplossPrice":0,
+   "Symbol":{
+      "Currency":"THB",
+      "Exchange":"EQUITY",
+      "Name":"PTT"
+   },
+   "TakeprofitPrice":0,
+   "Time":"\/Date(1566136458901+0700)\/",
+   "TimeInForce":0,
+   "TrailingStep":0,
+   "TrustID":""
+}
 ```
