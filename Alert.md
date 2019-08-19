@@ -21,6 +21,7 @@
 
 **Design standby alert**
 ![alert_d1](http://www.missionsoftwarethailand.com/files/alert_d_1.png)
+
 **Design running alert**
 ![alert_d1](http://www.missionsoftwarethailand.com/files/alert_d_2.png)
 
