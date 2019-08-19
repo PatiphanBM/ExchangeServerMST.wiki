@@ -7,7 +7,7 @@
 2. Click "Stop Alert" sending "AlertUnsubscribeRequest" message to DataServer for unregister alert.
 3. Receive alert signal from "AlertSubscribeResponse" and display message to alert log + popup notify.
 
-![example](https://www.missionsoftwarethailand.com/files/alert_0003.jpg)
+![alert_d1](http://www.missionsoftwarethailand.com/files/alert_d_2.png)
 
 4. if checked "Enable alert line", sending message to line.
 5. "Line Setting" available to use same design.
