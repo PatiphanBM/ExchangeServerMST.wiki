@@ -19,6 +19,12 @@
 
 ![flow](https://www.missionsoftwarethailand.com/files/AlertSubscribeRequest_flow2.jpg)
 
+**Design standby alert**
+![alert_d1](http://www.missionsoftwarethailand.com/files/alert_d_1.png)
+**Design running alert**
+![alert_d1](http://www.missionsoftwarethailand.com/files/alert_d_2.png)
+
+
 |  Field | Type |Description|
 |:-|:-|:-|
 |  AlertName | String  |  |
