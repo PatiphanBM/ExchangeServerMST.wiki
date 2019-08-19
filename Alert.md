@@ -1,6 +1,6 @@
 ## Alert Page (********** Part request to "DataServer" *****************)
 
-![design alert](https://www.missionsoftwarethailand.com/files/alert_0001.jpg)
+![alert_d1](http://www.missionsoftwarethailand.com/files/alert_d_1.png)
 
 **Requirement**
 1. Click "Run Alert" sending "AlertSubscribeRequest" message to DataServer for register alert.
