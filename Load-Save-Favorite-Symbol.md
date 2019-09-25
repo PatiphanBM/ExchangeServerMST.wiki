@@ -1,3 +1,5 @@
+[FavoriteSymbol]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Load-Save-Favorite-Symbol#favoritesymbol
+[FavoriteSymbolItem]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Load-Save-Favorite-Symbol#favoritesymbolitem
 ### LoadFavoriteSymbolsRequest
 |Field | Type | Description |
 |:-|:-|:-|
@@ -14,7 +16,7 @@
 ### LoadFavoriteSymbolsResponse
 |Field | Type | Description |
 |:-|:-|:-|
-|List	|List<_FavoriteSymbol_>	||
+|List	|List<_[FavoriteSymbol][FavoriteSymbol]_>||
 
 **Example : LoadFavoriteSymbolsResponse**
 ```json5
@@ -67,7 +69,7 @@
 ### SaveFavoriteSymbolsRequest
 |Field | Type | Description |
 |:-|:-|:-|
-|Username	|String	||
+|Username|String	||
 
 **Example : SaveFavoriteSymbolsRequest**
 ```json5
@@ -121,7 +123,7 @@
 ### SaveFavoriteSymbolsResponse
 |Field | Type | Description |
 |:-|:-|:-|
-|Complete	|boolean	||
+|Complete|boolean	||
 |Error	|String	||
 
 **Example : SaveFavoriteSymbolsResponse**
@@ -137,7 +139,7 @@
 |Properties | Type | Description |
 |:-|:-|:-|
 |Name	|String	||
-|Symbols	|List<_FavoriteSymbolItem_>	||
+|Symbols	|List<_[FavoriteSymbolItem][FavoriteSymbolItem]_>	||
 
 ### FavoriteSymbolItem
 |Properties | Type | Description |
