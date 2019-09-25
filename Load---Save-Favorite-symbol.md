@@ -1,0 +1,1 @@
+##Load / Save Favorite symbol
