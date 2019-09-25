@@ -124,6 +124,15 @@
 |Complete	|boolean	||
 |Error	|String	||
 
+**Example : SaveFavoriteSymbolsResponse**
+```json5
+{
+ "Error":"",
+ "Complete":true,
+ "MsgType":"SaveFavoriteSymbolsResponse"
+}
+```
+
 ### FavoriteSymbol
 |Properties | Type | Description |
 |:-|:-|:-|
