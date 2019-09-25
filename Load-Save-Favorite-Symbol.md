@@ -69,6 +69,55 @@
 |:-|:-|:-|
 |Username	|String	||
 
+**Example : SaveFavoriteSymbolsRequest**
+```json5
+{
+ "Username":"Admin",
+ "Lists":[
+  {
+   "Name":"FAV 1",
+   "Symbols":[
+    {
+     "Symbol":"PTT",
+     "Type":0
+    },
+    {
+     "Symbol":"SCB",
+     "Type":0
+    },
+    {
+     "Symbol":"EA",
+     "Type":0
+    }
+ ]},
+  {
+   "Name":"FAV 2_Test",
+   "Symbols":[
+    {
+     "Symbol":"BBL",
+     "Type":0
+    },
+    {
+     "Symbol":"SCB",
+     "Type":0
+    },
+    {
+     "Symbol":"THAI",
+     "Type":0
+    },
+    {
+     "Symbol":"BANPU",
+     "Type":0
+    },
+    {
+     "Symbol":"S50U19",
+     "Type":0
+    }
+ ]}],
+ "MsgType":"SaveFavoriteSymbolsRequest"
+}
+```
+
 ### SaveFavoriteSymbolsResponse
 |Field | Type | Description |
 |:-|:-|:-|
