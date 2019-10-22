@@ -57,6 +57,8 @@
 
 # [Alert](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Alert)
 
+# [Alert v.2](https://github.com/PatiphanBM/ExchangeServerMST/wiki/Alert-v.2)
+
 # [News](https://github.com/PatiphanBM/ExchangeServerMST/wiki/News)
 - [News Reader](https://github.com/PatiphanBM/ExchangeServerMST/wiki/News#news-reader)
 - [News Setting](https://github.com/PatiphanBM/ExchangeServerMST/wiki/News#news-setting)
