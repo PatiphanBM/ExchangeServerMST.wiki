@@ -1,4 +1,3 @@
-## Alert v.2
 
 ![Alert Tabs V.2](https://www.missionsoftwarethailand.com/files/i-alert.jpg)
 
@@ -118,4 +117,29 @@ message to get alert infomation from server.
 }
 ```
 
+## Delete Alert
+message to delete alert infomation.
+
+|  Field | Type |Description|
+|:-|:-|:-|
+|  MagicNumber | int | uniq ID for identify alert |
+| MsgType |String | Identify type of message |
+
+**Example request**
+
+```json5
+{
+   "MagicNumber":12345678,
+   "MsgType":"DeleteAlertRequest"
+}
+```
+
+**Example response**
+
+```json5
+{
+   "Error":"",
+   "MsgType":"DeleteAlertResponse"
+}
+```
 
