@@ -1,3 +1,5 @@
+[OrderType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordertype
+
 
 ![Alert Tabs V.2](https://www.missionsoftwarethailand.com/files/i-alert.jpg)
 
