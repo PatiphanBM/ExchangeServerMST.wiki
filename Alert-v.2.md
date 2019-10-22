@@ -143,3 +143,89 @@ message to delete alert infomation.
 }
 ```
 
+
+
+## Save Alert Tab
+function for save alert tab to server
+
+
+**object AlertTab**
+
+|  Field | Type |Description|
+|:-|:-|:-|
+|  MagicNumber | int | uniq ID for identify alert |
+|  AlertName | string |  |
+| MsgType |String | Identify type of message |
+
+
+**message SaveAlertTabRequest**
+
+|  Field | Type |Description|
+|:-|:-|:-|
+|  Tabs | Lists of AlertTab | |
+| MsgType |String | Identify type of message |
+
+**Example request**
+
+```json5
+{
+   "Tabs":[
+      {
+         "MagicNumber":12345678,
+         "AlertName":"Alert Name Test"
+      }
+   ],
+   "MsgType":"SaveAlertTabRequest"
+}
+```
+
+**SaveAlertTabResponse**
+
+|  Field | Type |Description|
+|:-|:-|:-|
+|  Error | string | if string emply = complete |
+| MsgType |String | Identify type of message |
+
+
+```json5
+{
+   "Error":"",
+   "MsgType":"SaveAlertTabResponse"
+}
+```
+
+
+## Load Alert Tab
+function for load alert tab fromserver
+
+**message LoadAlertTabRequest**
+
+**Example request**
+
+```json5
+{
+   "MsgType":"LoadAlertTabRequest"
+}
+```
+
+**LoadAlertTabResponse**
+
+|  Field | Type |Description|
+|:-|:-|:-|
+|  Tabs | Lists of AlertTab | |
+|  Error | string | if string emply = complete |
+| MsgType |String | Identify type of message |
+
+
+```json5
+{
+   "Tabs":[
+      {
+         "MagicNumber":12345678,
+         "AlertName":"Alert Name Test"
+      }
+   ],
+   "Error":"",
+   "MsgType":"LoadAlertTabResponse"
+}
+```
