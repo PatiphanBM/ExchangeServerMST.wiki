@@ -18,7 +18,7 @@ message to save alert infomation to server.
 | EnableOrder| bool|  |
 | TradeSymbol | string |  |
 | Quantity| int|  |
-| OrderType | int|  |
+| OrderType   |_[OrderType][OrderType]_|Order Type|Type|
 | LimitPrice| decimal |  |
 | AccountTrade | string |  |
 | TakeprofitPrice | decimal  |  |
