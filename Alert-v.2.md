@@ -1,1 +1,121 @@
 ## Alert v.2
+
+![Alert Tabs V.2](https://www.missionsoftwarethailand.com/files/i-alert.jpg)
+
+## SaveAlertRequest
+message to save alert infomation to server.
+
+|  Field | Type |Description|
+|:-|:-|:-|
+|  MagicNumber | int | uniq ID for identify alert |
+| AlertName | string |  |
+| Periodicity | string |  |
+| Interval| int|  |
+| BarsCount| int|  |
+| BuyScript | string |  |
+| SellScript | string |  |
+| ExitLongScript | string |  |
+| ExitShortScript | string |  |
+| EnableOrder| bool|  |
+| TradeSymbol | string |  |
+| Quantity| int|  |
+| OrderType | int|  |
+| LimitPrice| decimal |  |
+| AccountTrade | string |  |
+| TakeprofitPrice | decimal  |  |
+| StoplossPrice | decimal |  |
+| BreakEven | decimal |  |
+| TrailingStep | decimal  |  |
+| MsgType |String | Identify type of message |
+
+**Example request**
+
+```json5
+{
+   "MagicNumber":12345678,
+   "AlertName":"Alert Name Test",
+   "Symbol":"S50Z19",
+   "Periodicity":"Minute",
+   "Interval":300,
+   "BarsCount":200,
+   "BuyScript":"Close > open",
+   "SellScript":"Close < open",
+   "ExitLongScript":"",
+   "ExitShortScript":"",
+   "EnableOrder":true,
+   "TradeSymbol":"S50Z19",
+   "Quantity":800,
+   "OrderType":1,
+   "LimitPrice":1050.0,
+   "AccountTrade":"85000420",
+   "TakeprofitPrice":1080.0,
+   "StoplossPrice":1020.0,
+   "BreakEven":10.0,
+   "TrailingStep":5.0,
+   "MsgType":"SaveAlertRequest"
+}
+```
+
+**Example response**
+
+```json5
+{
+   "MagicNumber":0,
+   "Error":"",
+   "MsgType":"SaveAlertResponse"
+}
+```
+
+## LoadAlertRequest
+message to get alert infomation from server.
+
+**Example request**
+
+```json5
+{
+   "MsgType":"LoadAlertRequest"
+}
+```
+
+**LoadAlertResponse**
+
+|  Field | Type |Description|
+|:-|:-|:-|
+|  Error | string | if string emply = complete |
+| Alerts | List of AlertInfo |  |
+| Periodicity | string |  |
+| MsgType |String | Identify type of message |
+
+**Example response**
+```json5
+{
+   "Alerts":[
+      {
+         "MagicNumber":12345678,
+         "AlertName":"Alert Name Test",
+         "Symbol":"S50Z19",
+         "Periodicity":"Minute",
+         "Interval":300,
+         "BarsCount":200,
+         "BuyScript":"Close > open",
+         "SellScript":"Close < open",
+         "ExitLongScript":"",
+         "ExitShortScript":"",
+         "EnableOrder":true,
+         "TradeSymbol":"S50Z19",
+         "Quantity":800,
+         "OrderType":1,
+         "LimitPrice":1050.00000000,
+         "AccountTrade":"85000420",
+         "TakeprofitPrice":1080.00000000,
+         "StoplossPrice":1020.00000000,
+         "BreakEven":10.00000000,
+         "TrailingStep":5.00000000
+      }
+   ],
+   "Error":"",
+   "MsgType":"LoadAlertResponse"
+}
+```
+
+
