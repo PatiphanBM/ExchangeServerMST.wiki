@@ -10,6 +10,7 @@ message to save alert infomation to server.
 |:-|:-|:-|
 |  MagicNumber | int | uniq ID for identify alert |
 | AlertName | string |  |
+| Symbol| string |  |
 | Periodicity | string |  |
 | Interval| int|  |
 | BarsCount| int|  |
