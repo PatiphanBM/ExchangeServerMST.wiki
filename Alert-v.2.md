@@ -18,7 +18,7 @@ message to save alert infomation to server.
 | SellScript | string |  |
 | ExitLongScript | string |  |
 | ExitShortScript | string |  |
-| EnableOrder| bool| 1 = true , 0 = false |
+| EnableOrder| bool| 1 = true(checked) , 0 = false(unchecked) |
 | TradeSymbol | string |  |
 | Quantity| int|  |
 | OrderType   |_[OrderType][OrderType]_|Order Type|Type|
