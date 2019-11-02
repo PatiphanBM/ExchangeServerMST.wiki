@@ -11,7 +11,7 @@ message to save alert infomation to server.
 |  MagicNumber | int | uniq ID for identify alert |
 | AlertName | string |  |
 | Symbol| string |  |
-| Periodicity | string |  |
+| Periodicity | string | i.e. Minute , Hour , ... |
 | Interval| int|  |
 | BarsCount| int|  |
 | BuyScript | string |  |
