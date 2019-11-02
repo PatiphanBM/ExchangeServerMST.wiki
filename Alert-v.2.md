@@ -1,7 +1,7 @@
 [OrderType]: https://github.com/PatiphanBM/ExchangeServerMST/wiki/Login#ordertype
 
 
-![Alert Tabs V.2](https://www.missionsoftwarethailand.com/files/i-alert.jpg)
+![Alert Tabs V.2](https://www.missionsoftwarethailand.com/files/alert3.png)
 
 ## SaveAlertRequest
 message to save alert infomation to server.
